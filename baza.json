@@ -1,0 +1,95 @@
+{
+  "versiya": 2,
+  "mavzular": [
+    {
+      "id": 1,
+      "sarlavha": "Mehnat shartnomasini bekor qilish asoslari. Xodim tashabbusi",
+      "qisqaIzoh": "O'zR Mehnat kodeksi 155–160-moddalar tahlili",
+      "maruza": "Mehnat shartnomasini bekor qilish asoslari O'zbekiston Respublikasi Mehnat kodeksining 155-moddasida belgilangan.\n\n1. Taraflarning kelishuvi (MK 157-modda) — istalgan vaqtda yozma kelishuv asosida.\n2. Xodimning tashabbusi (MK 160-modda) — xodim ish beruvchini kamida 14 kalendar kun oldin yozma ravishda ogohlantirib, mehnat shartnomasini bekor qilishga haqli.\n3. Ogohlantirish muddati tugagunga qadar xodim o'z arizasini qaytarib olishga haqli (agar uning o'rniga boshqa xodim taklif etilmagan bo'lsa).",
+      "slaydlar": [
+        {
+          "sarlavha": "1-slayd: Bekor qilishning umumiy asoslari",
+          "matn": "• Taraflarning kelishuvi (157-modda)\n• Shartnoma muddatining tugashi (158-modda)\n• Xodimning tashabbusi (160-modda)\n• Ish beruvchining tashabbusi (161-modda)"
+        },
+        {
+          "sarlavha": "2-slayd: Xodim tashabbusi muddatlari",
+          "matn": "• Umumiy ogohlantirish muddati: 14 kalendar kun\n• Rahbar va o'rinbosarlar uchun: 1 oy\n• Mavsumiy xodimlar uchun: 3 kalendar kun"
+        }
+      ],
+      "kazuslar": [
+        {
+          "shart": "Xodim 1-dekabr kuni o'z xohishi bilan ishdan bo'shash haqida ariza berdi. 10-dekabr kuni esa fikridan qaytib, arizasini qaytarib olishni so'radi. Ish beruvchi uning o'rniga hali hech kimni ishga taklif qilmagan, lekin arizani qaytarishni rad etdi. Ish beruvchi haqmi?",
+          "yechim": "Yo'q, ish beruvchi nohaq. O'zR Mehnat kodeksining 160-moddasiga ko'ra, ogohlantirish muddati (14 kun) tugagunga qadar xodim o'z arizasini qaytarib olishga haqli. Agar uning o'rniga qonunan rad etib bo'lmaydigan boshqa xodim taklif etilmagan bo'lsa, ish beruvchi mehnat shartnomasini bekor qila olmaydi."
+        }
+      ],
+      "nazariySavollar": [
+        "Mehnat shartnomasini bekor qilish va uning amal qilishini to'xtatish tushunchalari o'rtasidagi farq nimada?",
+        "Qaysi hollarda xodim ogohlantirish muddati tugamasdan turib ishdan bo'shashni talab qilishga haqli?"
+      ]
+    },
+    {
+      "id": 2,
+      "sarlavha": "Ish vaqti va dam olish vaqti",
+      "qisqaIzoh": "O'zR Mehnat kodeksi 181–215-moddalar tahlili",
+      "maruza": "Ish vaqti — xodim ichki mehnat tartib-qoidalariga, smena grafiklariga yoki mehnat shartnomasi shartlariga muvofiq o'z mehnat majburiyatlarini bajarishi lozim bo'lgan vaqtdir (MK 181-modda).\n\n1. Ish vaqtining normal muddati haftasiga 40 soatdan ortiq bo'lishi mumkin emas (MK 182-modda).\n2. Qisqartirilgan ish vaqti 18 yoshga to'lmagan xodimlar, I va II guruh nogironligi bo'lgan shaxslar hamda noqulay mehnat sharoitida band bo'lgan xodimlar uchun belgilanadi (MK 183–185-moddalar).\n3. Yillik asosiy mehnat ta'tilining eng kam muddati 21 kalendar kunni tashkil etadi (MK 217-modda).",
+      "slaydlar": [
+        {
+          "sarlavha": "1-slayd: Ish vaqti turlari",
+          "matn": "• Normal ish vaqti: haftasiga 40 soatgacha\n• Qisqartirilgan ish vaqti: 16–18 yoshlilarga 36 soatgacha, 15–16 yoshlilarga 24 soatgacha\n• To'liqsiz ish vaqti: taraflar kelishuviga ko'ra (ishlangan vaqtga mutanosib haq to'lanadi)"
+        },
+        {
+          "sarlavha": "2-slayd: Dam olish vaqti turlari",
+          "matn": "• Ish kuni davomidagi tanaffuslar (30 daqiqadan 2 soatgacha)\n• Har kunlik (smenalararo) dam olish\n• Dam olish kunlari (haftalik uzluksiz dam olish — kamida 42 soat)\n• Ishlanmaydigan bayram kunlari va yillik mehnat ta'tillari"
+        }
+      ],
+      "kazuslar": [
+        {
+          "shart": "17 yoshli kollej bitiruvchisi korxonaga ishga qabul qilindi va unga haftasiga 40 soatlik ish rejimi belgilandi. Xodimning ota-onasi bunga e'tiroz bildirdi. Ish beruvchining harakati qonuniymi?",
+          "yechim": "Nohaq. O'zR Mehnat kodeksining 184-moddasiga ko'ra, 16 yoshdan 18 yoshgacha bo'lgan xodimlar uchun ish vaqtining muddati haftasiga 36 soatdan oshmasligi kerak va ularga ish haqi to'liq stavka miqdorida to'lanadi."
+        }
+      ],
+      "nazariySavollar": [
+        "Qisqartirilgan ish vaqti va to'liqsiz ish vaqtining huquqiy farqlarini tushuntiring.",
+        "Ish vaqtidan tashqari ishlarga jalb etishning cheklangan muddatlari qancha?"
+      ]
+    }
+  ],
+  "testlar": [
+    {
+      "mavzuId": 1,
+      "savol": "Xodim tashabbusi bilan mehnat shartnomasini bekor qilishda umumiy ogohlantirish muddati necha kunni tashkil etadi?",
+      "variantlar": [
+        "7 kalendar kun",
+        "14 kalendar kun",
+        "1 oy",
+        "3 ish kuni"
+      ],
+      "togriIndex": 1,
+      "izoh": "O'zR Mehnat kodeksi 160-moddasiga muvofiq umumiy ogohlantirish muddati 14 kalendar kundan iborat."
+    },
+    {
+      "mavzuId": 1,
+      "savol": "Ogohlantirish muddati tugagach, mehnat shartnomasi bekor qilinmagan va mehnat munosabatlari davom etayotgan bo'lsa, ariza o'z kuchini saqlab qoladimi?",
+      "variantlar": [
+        "Ha, ish beruvchi istalgan payt buyruq chiqarishi mumkin",
+        "Yo'q, ariza o'z kuchini yo'qotadi va shartnoma bekor qilinmagan hisoblanadi",
+        "Faqat kasaba uyushmasi roziligi bilan",
+        "Yana 14 kunga uzaytiriladi"
+      ],
+      "togriIndex": 1,
+      "izoh": "MK 160-moddasiga ko'ra, muddat tugagach xodim ishni davom ettirsa, ariza o'z kuchini yo'qotadi."
+    },
+    {
+      "mavzuId": 2,
+      "savol": "O'zR Mehnat kodeksiga ko'ra yillik asosiy mehnat ta'tilining eng kam muddati necha kalendar kunni tashkil etadi?",
+      "variantlar": [
+        "15 kalendar kun",
+        "21 kalendar kun",
+        "24 kalendar kun",
+        "30 kalendar kun"
+      ],
+      "togriIndex": 1,
+      "izoh": "O'zR Mehnat kodeksining 217-moddasiga muvofiq yillik asosiy mehnat ta'tilining eng kam muddati 21 kalendar kundir."
+    }
+  ]
+}
