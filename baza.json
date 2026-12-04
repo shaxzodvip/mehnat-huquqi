@@ -1,95 +1,284 @@
 {
-  "versiya": 2,
+  "versiya": 3,
   "mavzular": [
     {
-      "id": 1,
-      "sarlavha": "Mehnat shartnomasini bekor qilish asoslari. Xodim tashabbusi",
-      "qisqaIzoh": "O'zR Mehnat kodeksi 155–160-moddalar tahlili",
-      "maruza": "Mehnat shartnomasini bekor qilish asoslari O'zbekiston Respublikasi Mehnat kodeksining 155-moddasida belgilangan.\n\n1. Taraflarning kelishuvi (MK 157-modda) — istalgan vaqtda yozma kelishuv asosida.\n2. Xodimning tashabbusi (MK 160-modda) — xodim ish beruvchini kamida 14 kalendar kun oldin yozma ravishda ogohlantirib, mehnat shartnomasini bekor qilishga haqli.\n3. Ogohlantirish muddati tugagunga qadar xodim o'z arizasini qaytarib olishga haqli (agar uning o'rniga boshqa xodim taklif etilmagan bo'lsa).",
+      "id": 0,
+      "sarlavha": "Kirish: Mehnat huquqi, qonunchilik hujjatlari, XMT standartlari va ilova haqida",
+      "qisqaIzoh": "Me'yoriy-huquqiy asoslar, xalqaro standartlar va platforma qo'llanmasi",
+      "maruza": "1. MEHNAT HUQUQI VA O'ZBEKISTON RESPUBLIKASI MEHNAT KODEKSI\n\nMehnat huquqi — xodim va ish beruvchi o'rtasidagi yollanma mehnat munosabatlarini hamda ular bilan bevosita bog'liq ijtimoiy munosabatlarni tartibga soluvchi mustaqil huquq sohasidir.\n\nO'zbekiston Respublikasining yangi tahrirdagi Mehnat kodeksi 2022-yil 28-oktabrda qabul qilingan va 2023-yil 30-apreldan kuchga kirgan. Kodeks 7 bo'lim, 34 bob va 593 moddadan iborat bo'lib, xodimlar, ish beruvchilar va davlat manfaatlarining muvozanatini ta'minlashga qaratilgan.\n\n2. MEHNAT HUQUQI HAQIDAGI BOSHQA QONUNCHILIK HUJJATLARI\n\nMehnat munosabatlari tizimida Mehnat kodeksidan tashqari quyidagi asosiy qonun va qonunosti hujjatlari amal qiladi:\n• O'zbekiston Respublikasi Konstitutsiyasi (42–45-moddalar — munosib mehnat, bandlik, majburiy mehnatni taqiqlash va dam olish huquqi);\n• «Aholi bandligi to'g'risida»gi, «Mehnatni muhofaza qilish to'g'risida»gi, «Kasaba uyushmalari to'g'risida»gi va «Davlat fuqarolik xizmati to'g'risida»gi qonunlar;\n• O'zbekiston Respublikasi Prezidentining farmon va qarorlari, Vazirlar Mahkamasining qarorlari hamda Kambag'allikni qisqartirish va bandlik vazirligining normativ-huquqiy hujjatlari;\n• Ijtimoiy sheriklik hujjatlari: bosh, tarmoq va hududiy jamoa kelishuvlari, jamoa shartnomalari hamda tashkilotning ichki mehnat tartib-qoidalari.\n\n3. XMT KONVENSIYALARI, TAVSIYALARI VA XALQARO STANDARTLAR\n\nXalqaro mehnat tashkiloti (XMT) 1919-yilda tashkil etilgan bo'lib, mehnat sohasidagi xalqaro standartlarni ishlab chiqadi. O'zbekiston Respublikasi XMTning 25 ta konvensiyasini (jumladan, barcha fundamental konvensiyalarni) ratifikatsiya qilgan:\n• Majburiy mehnatni tugatish to'g'risidagi 29- va 105-son konvensiyalar;\n• Birlashish erkinligi va jamoaviy muzokaralar to'g'risidagi 87- va 98-son konvensiyalar;\n• Teng haq to'lash va kamsitishni taqiqlash to'g'risidagi 100- va 111-son konvensiyalar;\n• Ishga qabul qilish uchun eng kichik yosh va bolalar mehnatining og'ir shakllarini taqiqlash to'g'risidagi 138- va 182-son konvensiyalar.\n\nXMT tavsiyalari ratifikatsiya qilinmasa-da, milliy qonunchilikni takomillashtirish va mehnat standartlarini qo'llashda muhim uslubiy manba bo'lib xizmat qiladi. MK 10-moddasiga ko'ra, xalqaro shartnomada xodimlar uchun imtiyozliroq qoida belgilangan bo'lsa, xalqaro shartnoma qoidalari qo'llaniladi.\n\n4. USHBU ILOVA HAQIDA MA'LUMOT\n\n«Mehnat huquqi» mobil platformasi Toshkent viloyati yuridik texnikumi o'qituvchisi Xalilov Shaxzod tomonidan 5PM1130 «Mehnat huquqi» moduli o'quv dasturi asosida ishlab chiqilgan.\n\nIlova imkoniyatlari:\n• Mavzular bo'limi — har bir mavzu bo'yicha to'liq ma'ruza matni, interaktiv slayd-taqdimotlar, amaliy kazuslar (huquqiy yechimlari bilan) va nazariy savollar;\n• Testlar bo'limi — o'zlashtirish darajasini tekshirish va har bir javobning kodeks moddalari asosidagi tahlili;\n• Hujjatlar bo'limi — ariza, buyruq va mehnat shartnomasi namunalarini to'ldirib, rasmiy A4 formatda PDF shaklda yuklab olish;\n• Offline + Online tizim — ilova internetsiz to'liq ishlaydi, internet ulanganda esa yangi mavzular va testlar avtomatik yangilanadi.",
       "slaydlar": [
         {
-          "sarlavha": "1-slayd: Bekor qilishning umumiy asoslari",
-          "matn": "• Taraflarning kelishuvi (157-modda)\n• Shartnoma muddatining tugashi (158-modda)\n• Xodimning tashabbusi (160-modda)\n• Ish beruvchining tashabbusi (161-modda)"
+          "sarlavha": "1-slayd: Yangi Mehnat kodeksi va Konstitutsiyaviy asos",
+          "matn": "• Yangi Mehnat kodeksi 2022-yil 28-oktabrda qabul qilinib, 2023-yil 30-apreldan kuchga kirgan\n• Tuzilishi: 7 bo'lim, 34 bob, 593 modda\n• Konstitutsiya 42–45-moddalari — munosib mehnat, bandlik, majburiy mehnat taqiqi va dam olish kafolati"
         },
         {
-          "sarlavha": "2-slayd: Xodim tashabbusi muddatlari",
-          "matn": "• Umumiy ogohlantirish muddati: 14 kalendar kun\n• Rahbar va o'rinbosarlar uchun: 1 oy\n• Mavsumiy xodimlar uchun: 3 kalendar kun"
+          "sarlavha": "2-slayd: Mehnat qonunchiligi tizimi",
+          "matn": "• Konstitutsiya va Mehnat kodeksi\n• Maxsus qonunlar («Aholi bandligi to'g'risida», «Mehnatni muhofaza qilish to'g'risida», «Kasaba uyushmalari to'g'risida»)\n• Prezident farmonlari, Hukumat qarorlari va idoraviy hujjatlar\n• Jamoa kelishuvlari, jamoa shartnomasi va tashkilotning ichki hujjatlari"
+        },
+        {
+          "sarlavha": "3-slayd: XMT konvensiyalari va xalqaro standartlar",
+          "matn": "• O'zbekiston XMTning 25 ta konvensiyasini ratifikatsiya qilgan\n• Fundamental yo'nalishlar: majburiy mehnat taqiqi (29, 105), birlashish erkinligi (87, 98), kamsitmaslik (100, 111), bolalar mehnati taqiqi (138, 182)\n• MK 10-modda: xalqaro shartnoma imtiyozliroq bo'lsa, ustuvor qo'llaniladi"
+        },
+        {
+          "sarlavha": "4-slayd: Ilovadan foydalanish qo'llanmasi",
+          "matn": "• Har bir mavzuda 4 ta bo'lim: Ma'ruza, Taqdimot, Kazuslar va Nazariy savollar\n• «Hujjatlar» bo'limida ma'lumotlarni kiritib, tayyor A4 PDF hujjat yasash mumkin\n• Internet yoqilganda «↻ Yangilash» tugmasi orqali yangi mavzular yuklanadi"
         }
       ],
       "kazuslar": [
         {
-          "shart": "Xodim 1-dekabr kuni o'z xohishi bilan ishdan bo'shash haqida ariza berdi. 10-dekabr kuni esa fikridan qaytib, arizasini qaytarib olishni so'radi. Ish beruvchi uning o'rniga hali hech kimni ishga taklif qilmagan, lekin arizani qaytarishni rad etdi. Ish beruvchi haqmi?",
-          "yechim": "Yo'q, ish beruvchi nohaq. O'zR Mehnat kodeksining 160-moddasiga ko'ra, ogohlantirish muddati (14 kun) tugagunga qadar xodim o'z arizasini qaytarib olishga haqli. Agar uning o'rniga qonunan rad etib bo'lmaydigan boshqa xodim taklif etilmagan bo'lsa, ish beruvchi mehnat shartnomasini bekor qila olmaydi."
+          "shart": "Korxona ichki mehnat tartib-qoidalarida xodimlar uchun yillik asosiy ta'til 18 kalendar kun etib belgilangan, Mehnat kodeksida esa kamida 21 kalendar kun, XMT konvensiyasida esa 3 ish haftasidan kam bo'lmasligi ko'rsatilgan. Qaysi hujjat qoidasi qo'llaniladi?",
+          "yechim": "MK 8 va 10-moddalariga ko'ra, quyi hujjat (ichki mehnat tartib-qoidalari) xodimning holatini qonunchilikka nisbatan yomonlashtira olmaydi. Shu sababli ichki hujjatning 18 kunlik ta'til haqidagi bandi haqiqiy emas va xodimga kamida 21 kalendar kunlik ta'til beriladi."
         }
       ],
       "nazariySavollar": [
-        "Mehnat shartnomasini bekor qilish va uning amal qilishini to'xtatish tushunchalari o'rtasidagi farq nimada?",
-        "Qaysi hollarda xodim ogohlantirish muddati tugamasdan turib ishdan bo'shashni talab qilishga haqli?"
+        "Yangi tahrirdagi Mehnat kodeksi qachon qabul qilingan va nechta bo'lim hamda moddadan iborat?",
+        "XMT konvensiyalari va tavsiyalari o'rtasidagi huquqiy farq nimada?",
+        "Xalqaro shartnoma normalari milliy mehnat qonunchiligidan ustun qo'llaniladigan holatni tushuntiring."
       ]
     },
     {
-      "id": 2,
-      "sarlavha": "Ish vaqti va dam olish vaqti",
-      "qisqaIzoh": "O'zR Mehnat kodeksi 181–215-moddalar tahlili",
-      "maruza": "Ish vaqti — xodim ichki mehnat tartib-qoidalariga, smena grafiklariga yoki mehnat shartnomasi shartlariga muvofiq o'z mehnat majburiyatlarini bajarishi lozim bo'lgan vaqtdir (MK 181-modda).\n\n1. Ish vaqtining normal muddati haftasiga 40 soatdan ortiq bo'lishi mumkin emas (MK 182-modda).\n2. Qisqartirilgan ish vaqti 18 yoshga to'lmagan xodimlar, I va II guruh nogironligi bo'lgan shaxslar hamda noqulay mehnat sharoitida band bo'lgan xodimlar uchun belgilanadi (MK 183–185-moddalar).\n3. Yillik asosiy mehnat ta'tilining eng kam muddati 21 kalendar kunni tashkil etadi (MK 217-modda).",
+      "id": 1,
+      "sarlavha": "Mehnat huquqi moduliga kirish va uning prinsiplari",
+      "qisqaIzoh": "O'zR Mehnat kodeksi 1–33-moddalar va Konstitutsiya 42–45-moddalar tahlili",
+      "maruza": "1. MEHNAT HUQUQI TUSHUNCHASI VA JAMIYATDAGI O'RNI\n\nMehnat huquqi — xodim bilan ish beruvchi o'rtasidagi yollanma mehnat munosabatlarini va ular bilan bevosita bog'liq munosabatlarni tartibga soluvchi mustaqil huquq sohasi. U uch ma'noda ishlatiladi: huquq sohasi (normalar yig'indisi), fan (bilim sohasi) va o'quv moduli (5PM1130).\n\nMKning 1-moddasiga ko'ra kodeks xodimlar, ish beruvchilar va davlat manfaatlarining muvozanatini ta'minlash asosida ish ko'radi. Mehnat shartnomasiga xodimning holatini qonunchilikka nisbatan yomonlashtiruvchi shart kiritish taqiqlanadi va u haqiqiy emas (MK 16–17-moddalar).\n\nKonstitutsiyaviy asos (42–45-moddalar):\n• 42-modda: munosib mehnat qilish, kasbni erkin tanlash, xavfsiz sharoit, kamsitishlarsiz va eng kam miqdordan kam bo'lmagan adolatli haq olish, homiladorligi yoki bolasi borligi sababli kamsitishni taqiqlash.\n• 43-modda: bandlikni ta'minlash, ishsizlikdan himoya qilish va kambag'allikni qisqartirish.\n• 44-modda: majburiy mehnatni hamda bolaning sog'lig'i, xavfsizligi va ta'lim olishiga xavf soluvchi bolalar mehnatini taqiqlash.\n• 45-modda: dam olish huquqi (ish vaqti chegarasi, dam olish va bayram kunlari, haq to'lanadigan yillik ta'til).\n\n2. MEHNAT HUQUQINING PREDMETI (MK 1 VA 11-MODDALAR)\n\nMehnat huquqining predmeti ikki guruh munosabatdan iborat:\nBirinchi guruh — yakka tartibdagi mehnatga oid munosabatlar. Uning 5 ta belgisi mavjud: 1) taraflarning kelishuviga asoslanadi; 2) muayyan mehnat vazifasi (kasb, lavozim) bajariladi; 3) xodim tomonidan shaxsan bajariladi; 4) ichki mehnat tartibiga bo'ysunadi; 5) haq evaziga amalga oshiriladi.\n\nIkkinchi guruh — bevosita bog'liq 5 ta ijtimoiy munosabat turi: ishga joylashtirish (oldin); kasbga tayyorlash, qayta tayyorlash va malaka oshirish (birga); ijtimoiy sheriklikdagi jamoaviy munosabatlar (birga); mehnat qonunchiligiga rioya etilishini tekshirish va nazorat qilish (birga); mehnat nizolarini ko'rib chiqish (birga yoki keyin).\n\nMehnat qonunchiligi muddatli harbiy xizmatchilarga, kuzatuv kengashi a'zolariga, xodim bo'lmagan taftish komissiyasi a'zolariga va fuqarolik-huquqiy shartnoma asosida ishlovchilarga tatbiq etilmaydi. Muhim yangilik: mehnat munosabatini amalda tartibga soladigan fuqarolik-huquqiy shartnoma tuzish taqiqlanadi (MK 11-modda, 3-qism); sud bunday munosabatni shartnoma tuzilgan kundan boshlab mehnat munosabati deb e'tirof etadi (MK 33-modda).\n\n3. MEHNAT HUQUQINING METODI\n\nMetodning to'rtta asosiy belgisi:\n1) Majburiy (imperativ) va kelishuvga asoslangan (dispozitiv) usullarning uyg'unligi — masalan, ish vaqti haftasiga 40 soatdan oshmasligi imperativ (MK 182-modda), ish haqi va qo'shimcha ta'til esa dispozitiv. Qonundan yaxshiroq shart qo'yish mumkin, yomonroq emas (MK 13 va 16-moddalar).\n2) Markazlashgan va lokal (ichki hujjatlar orqali) tartibga solishning uyg'unligi.\n3) Shartnoma tuzishda taraflarning tengligi, mehnat jarayonida esa xodimning ichki tartib va rahbar ko'rsatmalariga bo'ysunishi.\n4) Xodimlar vakillari (kasaba uyushmasi qo'mitasi) ishtiroki va ijtimoiy sheriklik.\n\n4. VAZIFALARI VA FUNKSIYALARI (MK 2-MODDA)\n\nMKning 2-moddasida 5 ta vazifa belgilangan: xodimlar mehnat huquqlarining davlat kafolatlarini belgilash; ish beruvchilarning kadr tanlash va mehnatni samarali tashkil etish huquqlarini ta'minlash; ijtimoiy sheriklikni rag'batlantirish; taraflarning huquq va qonuniy manfaatlari himoyasini ta'minlash; mehnat bozorining samarali faoliyatiga ko'maklashish.\nAsosiy funksiyalari: himoya funksiyasi (masalan, homilador ayolni ish beruvchi tashabbusi bilan bo'shatishni cheklash — MK 163-modda) va ishlab chiqarish (iqtisodiy) funksiyasi (mehnat intizomini talab qilish — MK 24-modda). Shuningdek, ijtimoiy va tarbiyaviy funksiyalar ajratiladi.\n\n5. MEHNAT HUQUQINING TIZIMI VA BOSHQA SOHALARDAN FARQI\n\nYangi Mehnat kodeksi 7 bo'lim, 34 bob va 593 moddadan iborat bo'lib, Umumiy qism (I–II bo'limlar, 1–93-moddalar) va Maxsus qismga (III–VII bo'limlar, 94–593-moddalar) bo'linadi. Fuqarolik huquqidan farqi — jarayon uchun haq to'lanishi, intizomiy bo'ysunish va kafolatlar mavjudligi; ma'muriy huquqdan farqi — shartnoma erkinligiga asoslanishi; ijtimoiy ta'minot huquqidan farqi — mehnat qilish davrini tartibga solishidir.\n\n6. MEHNAT HUQUQINING MANBALARI VA IERARXIYA QOIDASI (MK 10, 12-MODDALAR)\n\nManbalar ikki guruhga bo'linadi: 1) mehnat to'g'risidagi qonunchilik (Konstitutsiya, MK, boshqa qonunlar, Prezident farmon va qarorlari, Hukumat qarorlari, vazirlik hujjatlari); 2) mehnat haqidagi boshqa huquqiy hujjatlar (jamoa kelishuvlari, jamoa shartnomalari, ichki hujjatlar, buyruqlar). O'zbekiston XMTning 25 ta konvensiyasini ratifikatsiya qilgan; xalqaro shartnomada imtiyozliroq qoida bo'lsa, u qo'llaniladi (MK 10-modda).\nOltin qoida: quyi pog'onadagi hujjat xodimning holatini yuqori pog'onadagiga nisbatan faqat yaxshilashi mumkin, yomonlashtirishi mumkin emas (MK 8, 13–17-moddalar).\n\n7. MEHNAT HUQUQINING BESHTA ASOSIY PRINSIPI (MK 3–8-MODDALAR)\n\n1) Tenglik va kamsitishni taqiqlash (MK 4-modda): ishchanlik sifatlari va mehnat natijasiga bog'liq bo'lmagan belgilar (jinsi, yoshi, irqi, millati, tili, qarindoshlarida sudlanganlik, yashash joyi, dini, mulkiy holati va b.) bo'yicha to'g'ridan-to'g'ri ham, bilvosita ham kamsitish taqiqlanadi.\n2) Mehnat erkinligi va majburiy mehnatni taqiqlash (MK 5-modda): jazo qo'llash tahdidi ostida ixtiyoriy bo'lmagan har qanday ish taqiqlanadi. Istisnolar: harbiy/muqobil xizmat; favqulodda yoki harbiy holat; sud hukmi ijrosi.\n3) Ijtimoiy sheriklik (MK 6-modda): xodimlar, ish beruvchilar va davlat organlarining ikki tomonlama va uch tomonlama hamkorligi.\n4) Huquqlar ta'minlanishi va majburiyatlar bajarilishining kafolatlanganligi (MK 7-modda): ikki tomonlama javobgarlik va buzilgan huquqni tiklash mexanizmi.\n5) Xodimning huquqiy holati yomonlashishiga yo'l qo'yilmasligi (MK 8-modda).\n\n8. MEHNAT MUNOSABATLARINING SUBYEKTLARI (MK 19–26-MODDALAR)\n\nXodim — mehnat layoqati 16 yoshdan vujudga keladi (MK 20-modda). Istisnolar (MK 118-modda): 15 yoshdan o'quvchilar uchun o'qishdan bo'sh vaqtda yengil ishga ota-onadan birining yozma roziligi bilan; 15 yoshgacha esa faqat madaniy-tomosha, OAV va sportda har ikkala ota-ona roziligi hamda vasiylik organi ruxsati bilan.\nIsh beruvchi — tashkilotlar, ularning alohida bo'linmalari (filial, vakolatxona) hamda jismoniy shaxslar (YaTT, uy xizmatchisi yollagan fuqarolar). Shartnoma rasmiylashtirilmagan bo'lsa ham, ish beruvchi ijozati bilan haqiqatda ishga qo'yilgan kundan mehnat munosabati yuzaga kelgan hisoblanadi (MK 26, 128-moddalar).",
       "slaydlar": [
         {
-          "sarlavha": "1-slayd: Ish vaqti turlari",
-          "matn": "• Normal ish vaqti: haftasiga 40 soatgacha\n• Qisqartirilgan ish vaqti: 16–18 yoshlilarga 36 soatgacha, 15–16 yoshlilarga 24 soatgacha\n• To'liqsiz ish vaqti: taraflar kelishuviga ko'ra (ishlangan vaqtga mutanosib haq to'lanadi)"
+          "sarlavha": "1-slayd: Ma'ruza rejasi (8 ta asosiy masala)",
+          "matn": "• Mehnat huquqi tushunchasi va jamiyatdagi o'rni\n• Mehnat huquqining predmeti va metodi\n• Vazifalari, funksiyalari va tizimi\n• Mehnat huquqining manbalari va ierarxiyasi\n• Asosiy prinsiplari (MK 3–8-moddalar) va subyektlari"
         },
         {
-          "sarlavha": "2-slayd: Dam olish vaqti turlari",
-          "matn": "• Ish kuni davomidagi tanaffuslar (30 daqiqadan 2 soatgacha)\n• Har kunlik (smenalararo) dam olish\n• Dam olish kunlari (haftalik uzluksiz dam olish — kamida 42 soat)\n• Ishlanmaydigan bayram kunlari va yillik mehnat ta'tillari"
+          "sarlavha": "2-slayd: Mavzu yakunida egallanadigan ko'nikmalar",
+          "matn": "• Chegarani ajratish: mehnat huquqi nimani tartibga solishi va solmasligini farqlash\n• Shartnomani farqlash: mehnat shartnomasini fuqarolik-huquqiy shartnomadan ajratish\n• Prinsiplarni qo'llash: MK 3–8-moddalardagi 5 ta prinsipga hayotiy misol keltirish\n• Ierarxiya: hujjatlar zanjirida qaysi qoida ustun turishini aniqlash"
+        },
+        {
+          "sarlavha": "3-slayd: Muammoli savol — kelishuv hamma narsani hal qiladimi?",
+          "matn": "• Vaziyat: do'kon egasi «Oyiga 2 kun dam olasan, ta'til yo'q» deydi va Dilnoza rozi bo'lib imzolaydi\n• Savol: bu shart yuridik kuchga egami?\n• Javob: yo'q! Xodim holatini qonundan yomonlashtiruvchi shart haqiqiy emas (MK 16–17-moddalar)"
+        },
+        {
+          "sarlavha": "4-slayd: Mehnat huquqi tushunchasi (uch ma'noda)",
+          "matn": "• Huquq sohasi — yollanma mehnat munosabatlarini tartibga soluvchi normalar yig'indisi\n• Fan — shu normalar va amaliyotni o'rganadigan bilim sohasi\n• O'quv moduli — 10 ta mavzu va 120 soatdan iborat o'quv kursi"
+        },
+        {
+          "sarlavha": "5-slayd: Jamiyatdagi o'rni — uch tomon manfaatlari muvozanati",
+          "matn": "• Xodim iqtisodiy jihatdan kuchsizroq taraf — qonun eng kam kafolatlarni himoya qiladi\n• Ish beruvchi kadr tanlash, mehnatni tashkil etish va intizomni talab qilish huquqiga ega\n• MK 1-modda: xodim, ish beruvchi va davlat manfaatlarining muvozanati ta'minlanadi"
+        },
+        {
+          "sarlavha": "6-slayd: Konstitutsiyaviy asos (42–45-moddalar)",
+          "matn": "• 42-modda: munosib mehnat, kasbni erkin tanlash, kamsitishsiz adolatli haq, homilador ayollarni himoyalash\n• 43-modda: bandlikni ta'minlash, ishsizlikdan himoya va kambag'allikni qisqartirish\n• 44-modda: majburiy mehnat va xavfli bolalar mehnatini taqiqlash\n• 45-modda: dam olish huquqi, bayram kunlari va haq to'lanadigan yillik ta'til"
+        },
+        {
+          "sarlavha": "7-slayd: Predmet — ikki guruh ijtimoiy munosabatlar",
+          "matn": "• A) Yakka tartibdagi mehnat munosabatlari (xodim va ish beruvchi o'rtasida)\n• B) Bevosita bog'liq 5 ta munosabat: ishga joylashtirish (oldin), malaka oshirish, ijtimoiy sheriklik, nazorat (birga) va mehnat nizolari (keyin)"
+        },
+        {
+          "sarlavha": "8-slayd: Yakka tartibdagi mehnat munosabatining 5 belgisi",
+          "matn": "• 1. Kelishuvga asoslanadi (mehnat shartnomasi imzolanadi)\n• 2. Mehnat vazifasi bajariladi (bitta natija emas, doimiy lavozim)\n• 3. Shaxsan bajariladi (o'rniga boshqa odamni yuborish mumkin emas)\n• 4. Ichki mehnat tartibiga bo'ysunadi (ish vaqti va intizom majburiy)\n• 5. Haq evaziga amalga oshiriladi (muntazam oylik ish haqi)"
+        },
+        {
+          "sarlavha": "9-slayd: Mehnat shartnomasi va Fuqarolik-huquqiy shartnoma",
+          "matn": "• Haq to'lash asosi: mehnat jarayoni (MK) vs tayyor natija (FK)\n• Ijrochi: faqat xodimning o'zi (MK) vs boshqani jalb qilish mumkin (FK)\n• Bo'ysunish: ichki tartib va rahbar nazorati (MK) vs mustaqil ijrochi (FK)\n• Kafolatlar: ta'til, kasallik varaqasi, himoya bor (MK) vs yo'q (FK)"
+        },
+        {
+          "sarlavha": "10-slayd: Niqoblangan shartnoma taqiqlanadi (MK 11, 33-moddalar)",
+          "matn": "• Hujjatning nomi emas, munosabatning haqiqiy mazmuni hal qiladi\n• Mehnat munosabatini fuqarolik-huquqiy shartnoma bilan niqoblash taqiqlanadi (MK 11-modda)\n• Sud munosabatni shartnoma tuzilgan kundan mehnat munosabati deb e'tirof etadi (MK 33-modda)"
+        },
+        {
+          "sarlavha": "11-slayd: Mehnat huquqining metodi (4 ta belgi)",
+          "matn": "• 1. Majburiy (imperativ) va kelishuvga asoslangan (dispozitiv) usullar uyg'unligi\n• 2. Markazlashgan (qonun) va lokal (ichki hujjatlar) tartibga solish uyg'unligi\n• 3. Shartnoma tuzishda tenglik, mehnat jarayonida ichki tartibga bo'ysunish\n• 4. Xodimlar vakillari ishtiroki — ijtimoiy sheriklik"
+        },
+        {
+          "sarlavha": "12-slayd: Oltin qoida — faqat yaxshilash mumkin",
+          "matn": "• Mumkin: jamoa shartnomasida 28 kun, mehnat shartnomasida 30 kun ta'til belgilash\n• Mumkin emas: buyruq bilan 15 kun ta'til yoki haftasiga 50 soatlik ish belgilash\n• Qonun chegarasi: ish vaqti 40 soatgacha (MK 182-modda), yillik asosiy ta'til kamida 21 kalendar kun (MK 217-modda)"
+        },
+        {
+          "sarlavha": "13-slayd: Mehnat kodeksining 5 ta vazifasi (MK 2-modda)",
+          "matn": "• 1. Xodimlar mehnat huquqlarining davlat kafolatlarini belgilash\n• 2. Ish beruvchilarning kadr tanlash va mehnatni tashkil etish huquqlarini ta'minlash\n• 3. Mehnat sohasida ijtimoiy sheriklikni rag'batlantirish\n• 4. Xodimlar va ish beruvchilar manfaatlarini himoya qilish\n• 5. Mehnat bozorining samarali ishlashiga ko'maklashish"
+        },
+        {
+          "sarlavha": "14-slayd: Himoya va ishlab chiqarish funksiyalari",
+          "matn": "• Himoya funksiyasi: xodim huquqlarini qo'riqlaydi (masalan, homilador ayolni bo'shatish taqiqi — MK 163)\n• Ishlab chiqarish funksiyasi: mehnat unumdorligi va intizomni ta'minlaydi (MK 24)\n• Uyg'unlik: shtat qisqarganda 2 oy oldin ogohlantirish va ishdan bo'shatish nafaqasi to'lash"
+        },
+        {
+          "sarlavha": "15-slayd: Mehnat kodeksining tuzilishi (7 bo'lim, 593 modda)",
+          "matn": "• Umumiy qism: I. Umumiy qoidalar (1–33) va II. Ijtimoiy sheriklik (34–93)\n• Maxsus qism: III. Ishga joylashtirish (94–102) va IV. Yakka tartibdagi munosabatlar (103–366)\n• Maxsus qism: V. Kasbga tayyorlash (367–387), VI. Ayrim toifalar (388–526), VII. Himoya va nizolar (527–593)"
+        },
+        {
+          "sarlavha": "16-slayd: Manbalar ierarxiyasi (9 pog'ona)",
+          "matn": "• Qonunchilik: Konstitutsiya → Xalqaro shartnomalar (25 ta XMT konvensiyasi) → MK va qonunlar → Qonunosti hujjatlar\n• Boshqa hujjatlar: Jamoa kelishuvlari → Jamoa shartnomasi → Kelishilgan ichki hujjatlar → Buyruqlar → Mehnat shartnomasi\n• Yuridik kuch yuqoridan pastga kamayadi; quyi hujjat faqat yaxshilashi mumkin"
+        },
+        {
+          "sarlavha": "17-slayd: Mehnat huquqining 5 ta asosiy prinsipi (MK 3–8)",
+          "matn": "• 1. Tenglik va kamsitishni taqiqlash (MK 4) — odamni ishiga qarab baholang\n• 2. Mehnat erkinligi va majburiy mehnatni taqiqlash (MK 5)\n• 3. Ijtimoiy sheriklik (MK 6) — masalalar muzokara bilan hal qilinadi\n• 4. Huquq va majburiyatlarning kafolatlanganligi (MK 7)\n• 5. Xodim holatini yomonlashtirmaslik (MK 8)"
+        },
+        {
+          "sarlavha": "18-slayd: 1-prinsip — Tenglik va kamsitishni taqiqlash (MK 4)",
+          "matn": "• Kamsitish: ishchanlik sifatlariga bog'liq bo'lmagan belgilar (yosh, jins, propiska, qarindoshlar sudlanganligi) bo'yicha cheklov\n• To'g'ridan-to'g'ri ham, bilvosita ham (masalan, «kamida 185 sm bo'yli ombor mudiri») taqiqlanadi\n• Istisno: kasbning o'ziga xos talablari va himoyaga muhtoj shaxslarga g'amxo'rlik"
+        },
+        {
+          "sarlavha": "19-slayd: 2-prinsip — Mehnat erkinligi va majburiy mehnat taqiqi (MK 5)",
+          "matn": "• Majburiy mehnat — jazo (moddiy, jismoniy yoki ruhiy ta'sir) tahdidi ostida talab etiladigan ixtiyoriy bo'lmagan ish\n• Istisno 1: harbiy yoki muqobil xizmat bilan bog'liq ish\n• Istisno 2: favqulodda yoki harbiy holat sababli bajariladigan ish\n• Istisno 3: sudning qonuniy kuchga kirgan hukmi bo'yicha jazo sifatidagi ish"
+        },
+        {
+          "sarlavha": "20-slayd: 3–5-prinsiplar — Sheriklik, kafolat va yomonlashtirmaslik",
+          "matn": "• 3. Ijtimoiy sheriklik (MK 6): ikki va uch tomonlama muzokaralar (jamoa shartnomasi)\n• 4. Kafolatlanganlik (MK 7): ikki tomonlama javobgarlik, noqonuniy bo'shatilganda ishga tiklash va kompensatsiya (MK 174)\n• 5. Yomonlashtirmaslik (MK 8): «ta'tildan voz kechaman» degan shart boshidanoq haqiqiy emas"
+        },
+        {
+          "sarlavha": "21-slayd: Subyektlar — Xodim va Ish beruvchi (MK 19–26)",
+          "matn": "• Umumiy ishga kirish yoshi: 16 yosh (MK 20-modda)\n• 15 yosh: o'qishdan bo'sh vaqtda yengil ishga ota-onadan birining yozma roziligi bilan\n• 15 yoshgacha: faqat san'at, OAV va sportda ikkala ota-ona roziligi + vasiylik organi ruxsati bilan\n• Ish beruvchi: tashkilotlar, alohida bo'linmalar (filial) va jismoniy shaxslar (YaTT, uy xo'jaligi)"
         }
       ],
       "kazuslar": [
         {
-          "shart": "17 yoshli kollej bitiruvchisi korxonaga ishga qabul qilindi va unga haftasiga 40 soatlik ish rejimi belgilandi. Xodimning ota-onasi bunga e'tiroz bildirdi. Ish beruvchining harakati qonuniymi?",
-          "yechim": "Nohaq. O'zR Mehnat kodeksining 184-moddasiga ko'ra, 16 yoshdan 18 yoshgacha bo'lgan xodimlar uchun ish vaqtining muddati haftasiga 36 soatdan oshmasligi kerak va ularga ish haqi to'liq stavka miqdorida to'lanadi."
+          "shart": "1-kazus. «Zamin» MChJ dizayner Kamola bilan «xizmat ko'rsatish shartnomasi» tuzdi. Kamola har kuni 9:00–18:00 da ofisda ishlaydi, bo'lim boshlig'iga bo'ysunadi, har oy bir xil summa oladi. Olti oydan keyin kasal bo'lib qoldi; korxona kasallik varaqasiga haq to'lashdan bosh tortdi. Kamola nima qila oladi?",
+          "yechim": "Munosabatda mehnat munosabatining barcha belgilari (doimiy mehnat vazifasi, ichki tartibga bo'ysunish, muntazam ish haqi) mavjud. MKning 11-moddasi uchinchi qismiga ko'ra, mehnat munosabatlarini fuqarolik-huquqiy shartnoma bilan niqoblash taqiqlanadi. Kamola sudga murojaat qilib, munosabatni shartnoma tuzilgan kundan boshlab mehnat munosabati deb e'tirof ettirishi (MK 33-modda) va barcha mehnat kafolatlarini (kasallik varaqasi to'lovi, ta'til) undirishi mumkin."
+        },
+        {
+          "shart": "2-kazus. Supermarket e'loni: «Kassir kerak. Talablar: ayol, 30 yoshgacha, turmushga chiqmagan, shahar markazida yashovchi». 34 yoshli Nodira ariza berdi, lekin «yoshingiz to'g'ri kelmaydi» degan javob oldi. Qaysi prinsip buzilgan? Nodiraning huquqlari qanday?",
+          "yechim": "MKning 4-moddasida mustahkamlangan mehnat huquqlarining tengligi va kamsitishni taqiqlash prinsipi buzilgan (jinsi, yoshi, oilaviy ahvoli va yashash joyi bo'yicha kamsitish). Nodira MK 119-moddasiga asoslanib ishga qabul qilishni rad etish sababini yozma shaklda talab qilishga va sudga murojaat etishga haqli. MK 120-moddasiga ko'ra, rad etishning qonuniyligini isbotlash yuki ish beruvchiga yuklatiladi."
+        },
+        {
+          "shart": "3-kazus. Zavod direktori buyruq chiqardi: «Ishlab chiqarish rejasi bajarilmagani uchun barcha xodimlar bu yil 14 kun ta'til oladi». Buyruq qonuniymi?",
+          "yechim": "Yo'q, buyruq noqonuniy. MKning 8 va 18-moddalariga ko'ra, ish beruvchining buyrug'i xodimlarning holatini qonunchilikka nisbatan yomonlashtira olmaydi. MK 217-moddasiga muvofiq yillik asosiy mehnat ta'tilining eng kam muddati 21 kalendar kunni tashkil etadi. Shu sababli direktor buyrug'ining ta'tilni qisqartirish haqidagi qismi qabul qilingan paytdan boshlab haqiqiy emas (MK 17-modda)."
+        },
+        {
+          "shart": "4-kazus. Tuman hokimligi maktab o'qituvchilariga yakshanba kuni obodonlashtirish ishlariga chiqishni buyurdi; chiqmaganlarga hayfsan e'lon qilinishi aytildi. Vaziyatni baholang.",
+          "yechim": "Bu harakat O'zR Konstitutsiyasining 44-moddasi va MKning 5-moddasiga (mehnat erkinligi va majburiy mehnatni taqiqlash prinsipi) zid. Jazo (hayfsan) qo'llash tahdidi ostida o'qituvchining mehnat vazifasiga kirmaydigan va ixtiyoriy rozilik bo'lmagan ishga jalb qilish majburiy mehnat hisoblanadi. Mazkur holat MK 5-moddasidagi uchta istisnoning (harbiy xizmat, favqulodda holat, sud hukmi) hech biriga kirmaydi."
         }
       ],
       "nazariySavollar": [
-        "Qisqartirilgan ish vaqti va to'liqsiz ish vaqtining huquqiy farqlarini tushuntiring.",
-        "Ish vaqtidan tashqari ishlarga jalb etishning cheklangan muddatlari qancha?"
+        "Mehnat huquqining predmetiga qaysi munosabatlar kiradi? MK 11-moddasi asosida sanab bering.",
+        "Yakka tartibdagi mehnat munosabatining beshta belgisini ayting.",
+        "Mehnat shartnomasi fuqarolik-huquqiy shartnomadan qaysi mezonlar bo'yicha farq qiladi?",
+        "Imperativ va dispozitiv normaga bittadan misol keltiring.",
+        "MK 2-moddasidagi beshta vazifani ayting. Himoya va ishlab chiqarish funksiyalari qanday bog'langan?",
+        "To'g'ridan-to'g'ri va bilvosita kamsitish farqini misol bilan tushuntiring.",
+        "Qaysi uch holat majburiy mehnat hisoblanmaydi?",
+        "Jamoa shartnomasi qonunda belgilanganidan yomonroq shart belgilasa, nima bo'ladi?",
+        "Mehnatga oid huquq va muomala layoqati necha yoshdan vujudga keladi? Istisnolari qanday?",
+        "Kimlar ish beruvchi bo'lishi mumkin?"
       ]
     }
   ],
   "testlar": [
     {
       "mavzuId": 1,
-      "savol": "Xodim tashabbusi bilan mehnat shartnomasini bekor qilishda umumiy ogohlantirish muddati necha kunni tashkil etadi?",
+      "savol": "O'zbekiston Respublikasining yangi tahrirdagi Mehnat kodeksi qachondan kuchga kirgan?",
       "variantlar": [
-        "7 kalendar kun",
-        "14 kalendar kun",
-        "1 oy",
-        "3 ish kuni"
+        "2022-yil 28-oktabrdan",
+        "2023-yil 1-yanvardan",
+        "2023-yil 30-apreldan",
+        "2023-yil 8-dekabrdan"
       ],
-      "togriIndex": 1,
-      "izoh": "O'zR Mehnat kodeksi 160-moddasiga muvofiq umumiy ogohlantirish muddati 14 kalendar kundan iborat."
+      "togriIndex": 2,
+      "izoh": "Yangi tahrirdagi Mehnat kodeksi 2022-yil 28-oktabrda qabul qilinib, 2023-yil 30-apreldan kuchga kirgan."
     },
     {
       "mavzuId": 1,
-      "savol": "Ogohlantirish muddati tugagach, mehnat shartnomasi bekor qilinmagan va mehnat munosabatlari davom etayotgan bo'lsa, ariza o'z kuchini saqlab qoladimi?",
+      "savol": "Xodim bilan ish beruvchi o'rtasidagi mehnat munosabatini fuqarolik-huquqiy shartnoma bilan niqoblashning huquqiy oqibati qanday?",
       "variantlar": [
-        "Ha, ish beruvchi istalgan payt buyruq chiqarishi mumkin",
-        "Yo'q, ariza o'z kuchini yo'qotadi va shartnoma bekor qilinmagan hisoblanadi",
-        "Faqat kasaba uyushmasi roziligi bilan",
-        "Yana 14 kunga uzaytiriladi"
+        "Taraflar rozi bo'lsa, shartnoma o'z kuchida qoladi",
+        "Bunday shartnoma tuzish taqiqlanadi va sud uni shartnoma tuzilgan kundan mehnat munosabati deb e'tirof etadi",
+        "Faqat jarima solinadi, lekin mehnat daftarchasi yuritilmaydi",
+        "Shartnoma 6 oydan keyin avtomatik mehnat shartnomasiga aylanadi"
       ],
       "togriIndex": 1,
-      "izoh": "MK 160-moddasiga ko'ra, muddat tugagach xodim ishni davom ettirsa, ariza o'z kuchini yo'qotadi."
+      "izoh": "MKning 11-moddasi uchinchi qismi va 33-moddasiga ko'ra, bunday munosabat sud tomonidan shartnoma tuzilgan kundan boshlab mehnat munosabati deb e'tirof etiladi."
     },
     {
-      "mavzuId": 2,
-      "savol": "O'zR Mehnat kodeksiga ko'ra yillik asosiy mehnat ta'tilining eng kam muddati necha kalendar kunni tashkil etadi?",
+      "mavzuId": 1,
+      "savol": "O'zbekiston Respublikasi Mehnat kodeksi nechta bo'lim va nechta moddadan iborat?",
       "variantlar": [
-        "15 kalendar kun",
-        "21 kalendar kun",
-        "24 kalendar kun",
-        "30 kalendar kun"
+        "5 bo'lim, 294 modda",
+        "6 bo'lim, 450 modda",
+        "7 bo'lim, 593 modda",
+        "8 bo'lim, 610 modda"
+      ],
+      "togriIndex": 2,
+      "izoh": "Amaldagi Mehnat kodeksi 7 bo'lim, 34 bob va 593 moddadan iborat."
+    },
+    {
+      "mavzuId": 1,
+      "savol": "O'zbekiston Xalqaro mehnat tashkilotining (XMT) nechta konvensiyasini ratifikatsiya qilgan?",
+      "variantlar": [
+        "14 ta",
+        "19 ta",
+        "25 ta",
+        "32 ta"
+      ],
+      "togriIndex": 2,
+      "izoh": "O'zbekiston Respublikasi XMTning 25 ta konvensiyasini ratifikatsiya qilgan va ular MK 10-moddasiga ko'ra milliy qonunchilik tizimining tarkibiy qismidir."
+    },
+    {
+      "mavzuId": 1,
+      "savol": "Mehnat huquqi manbalari ierarxiyasining «oltin qoidasi» nimadan iborat?",
+      "variantlar": [
+        "Ish beruvchi buyrug'i jamoa shartnomasidan ustun turadi",
+        "Quyi pog'onadagi hujjat xodimning holatini yuqori pog'onadagiga nisbatan faqat yaxshilashi mumkin, yomonlashtirishi mumkin emas",
+        "Xodim yozma rozilik bersa, qonundagidan kamroq ta'til belgilash mumkin",
+        "Barcha ichki hujjatlar Vazirlar Mahkamasi tomonidan tasdiqlanishi shart"
       ],
       "togriIndex": 1,
-      "izoh": "O'zR Mehnat kodeksining 217-moddasiga muvofiq yillik asosiy mehnat ta'tilining eng kam muddati 21 kalendar kundir."
+      "izoh": "MKning 8, 13–17-moddalariga ko'ra, quyi hujjat xodim holatini faqat yaxshilashi mumkin; yomonlashtiruvchi shart qabul qilingan paytdan boshlab haqiqiy emas."
+    },
+    {
+      "mavzuId": 1,
+      "savol": "Quyidagilardan qaysi biri bilvosita kamsitishga misol bo'ladi?",
+      "variantlar": [
+        "Tarjimon lavozimi uchun ingliz tilini mukammal bilish talabi",
+        "17 yoshli o'smirni zararli ishlab chiqarish sexiga qabul qilmaslik",
+        "Ombor mudiri lavozimiga «bo'yi kamida 185 sm bo'lishi shart» degan talab qo'yish",
+        "Shifokor lavozimi uchun oliy tibbiy ma'lumot talab qilish"
+      ],
+      "togriIndex": 2,
+      "izoh": "MK 4-moddasiga ko'ra, tashqi ko'rinishda betaraf bo'lsa-da, ishning xususiyatiga bog'liq bo'lmagan va amalda ma'lum guruhni (masalan, ayollarni) chetga suradigan talab bilvosita kamsitishdir."
+    },
+    {
+      "mavzuId": 1,
+      "savol": "Qaysi holat MK 5-moddasiga ko'ra majburiy mehnat hisoblanmaydi?",
+      "variantlar": [
+        "Mukofotdan mahrum qilish tahdidi ostida o'qituvchilarni ko'cha tozalashga chiqarish",
+        "Sudning qonuniy kuchga kirgan hukmi bo'yicha jazo sifatida davlat organlari nazorati ostida bajariladigan ish",
+        "O'rniga odam topilmagani sababli xodimni 14 kundan ortiq majburlab ishlatish",
+        "Reja bajarilmagani uchun xodimlarni dam olish kuni tekinga ishlatish"
+      ],
+      "togriIndex": 1,
+      "izoh": "MK 5-moddasiga muvofiq faqat uchta holat — harbiy/muqobil xizmat, favqulodda/harbiy holat va sudning kuchga kirgan qarori ijrosi majburiy mehnat hisoblanmaydi."
+    },
+    {
+      "mavzuId": 1,
+      "savol": "Umumiy qoidaga ko'ra mehnatga oid huquq layoqati va muomala layoqati necha yoshdan vujudga keladi?",
+      "variantlar": [
+        "14 yoshdan",
+        "15 yoshdan",
+        "16 yoshdan",
+        "18 yoshdan"
+      ],
+      "togriIndex": 2,
+      "izoh": "MKning 20-moddasiga ko'ra mehnatga oid huquq layoqati va muomala layoqati bir vaqtda — 16 yoshga to'lgandan boshlab vujudga keladi."
+    },
+    {
+      "mavzuId": 1,
+      "savol": "15 yoshli o'quvchini o'qishdan bo'sh vaqtda yengil ishga qabul qilish uchun qanday rozilik talab etiladi?",
+      "variantlar": [
+        "Hech kimning roziligi shart emas",
+        "Ota-onadan birining (yoki ularning o'rnini bosuvchi shaxsning) yozma roziligi",
+        "Har ikkala ota-onaning notarial roziligi va hokimlik qarori",
+        "Faqat maktab direktorining ruxsati"
+      ],
+      "togriIndex": 1,
+      "izoh": "MKning 118-moddasiga ko'ra 15 yoshga to'lgan shaxslarni o'qishdan bo'sh vaqtda yengil ishga qabul qilish uchun ota-onadan birining yozma roziligi kifoya."
+    },
+    {
+      "mavzuId": 1,
+      "savol": "Mehnat shartnomasi yozma ravishda rasmiylashtirilmagan bo'lsa-da, xodim ish beruvchining ijozati bilan haqiqatda ishga qo'yilgan bo'lsa, shartnoma qachondan tuzilgan hisoblanadi?",
+      "variantlar": [
+        "Yozma shartnoma imzolangan kundan",
+        "Xodim haqiqatda ishga kirishgan kundan boshlab",
+        "Birinchi oylik maosh to'langan kundan",
+        "Sinov muddati tugagan kundan"
+      ],
+      "togriIndex": 1,
+      "izoh": "MKning 26 va 128-moddalariga ko'ra, xodim ish beruvchining ijozati bilan haqiqatda ishga qo'yilgan bo'lsa, mehnat shartnomasi ish boshlangan kundan tuzilgan hisoblanadi."
     }
   ]
 }
