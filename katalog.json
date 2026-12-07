@@ -1,1 +1,61 @@
-
+{
+  "versiya": 1,
+  "fanlar": [
+    {
+      "id": "mehnat",
+      "nomi": "Mehnat huquqi",
+      "qisqa": "MK · 593 modda",
+      "ikonka": "⚖️",
+      "rangHex": "#1D4ED8",
+      "jsonUrl": "https://raw.githubusercontent.com/shaxzodvip/mehnat-huquqi/refs/heads/main/baza.json"
+    },
+    {
+      "id": "oila",
+      "nomi": "Oila huquqi",
+      "qisqa": "OK · Nikoh va aliment",
+      "ikonka": "👨‍👩‍👧",
+      "rangHex": "#BE123C",
+      "jsonUrl": "https://raw.githubusercontent.com/shaxzodvip/mehnat-huquqi/refs/heads/main/oila.json"
+    },
+    {
+      "id": "mamuriy_huquq",
+      "nomi": "Ma'muriy huquq",
+      "qisqa": "Davlat boshqaruvi",
+      "ikonka": "🏛️",
+      "rangHex": "#6D28D9",
+      "jsonUrl": "https://raw.githubusercontent.com/shaxzodvip/mehnat-huquqi/refs/heads/main/mamuriy_huquq.json"
+    },
+    {
+      "id": "mamuriy_javobgarlik",
+      "nomi": "Ma'muriy javobgarlik",
+      "qisqa": "MJtK · Huquqbuzarliklar",
+      "ikonka": "🛡️",
+      "rangHex": "#B45309",
+      "jsonUrl": "https://raw.githubusercontent.com/shaxzodvip/mehnat-huquqi/refs/heads/main/mamuriy_javobgarlik.json"
+    },
+    {
+      "id": "ekologiya",
+      "nomi": "Ekologiya huquqi",
+      "qisqa": "Tabiatni muhofaza qilish",
+      "ikonka": "🌿",
+      "rangHex": "#047857",
+      "jsonUrl": "https://raw.githubusercontent.com/shaxzodvip/mehnat-huquqi/refs/heads/main/ekologiya.json"
+    },
+    {
+      "id": "iqtisodiy",
+      "nomi": "Iqtisodiy protsessual",
+      "qisqa": "IPK · Sud ishlari",
+      "ikonka": "📊",
+      "rangHex": "#0E7490",
+      "jsonUrl": "https://raw.githubusercontent.com/shaxzodvip/mehnat-huquqi/refs/heads/main/iqtisodiy.json"
+    },
+    {
+      "id": "ijro",
+      "nomi": "Ijro ishini yuritish",
+      "qisqa": "MIB va ijro hujjatlari",
+      "ikonka": "📜",
+      "rangHex": "#334155",
+      "jsonUrl": "https://raw.githubusercontent.com/shaxzodvip/mehnat-huquqi/refs/heads/main/ijro.json"
+    }
+  ]
+}
