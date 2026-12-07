@@ -24,7 +24,6 @@ BOB_REGEX = re.compile(
 )
 OKOZ_REGEX = re.compile(r"\b\d{2}\.\d{2}\.\d{2}\.\d{2}\b")
 
-# lex.uz interfeysidagi ortiqcha tugma va izoh matnlari
 CHIQINDI_IBORALAR = [
     r"Ҳужжатга таклиф юбориш",
     r"Аудиони тинглаш",
@@ -56,10 +55,8 @@ def kodeksni_olish(kodeks: dict) -> list:
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
 
-    # Faqat asosiy hujjat matni joylashgan qismni olish
     asosiy = soup.find(id="divCont") or soup
 
-    # 1. Barcha yashirin tugmalar, izohlar, audio va menyu bloklarini o'chirish
     for tag in asosiy.select(
         "script, style, button, svg, input, select, "
         ".lx_link_old, .lx_comment, .act_tools, .doc_tools, "
@@ -67,7 +64,6 @@ def kodeksni_olish(kodeks: dict) -> list:
     ):
         tag.decompose()
 
-    # Ichida faqat lex.uz tugma yozuvi bor qolgan bloklarni ham o'chirish
     for el in list(asosiy.find_all(["div", "span", "a", "ul", "li"])):
         if el.attrs is None:
             continue
@@ -75,14 +71,13 @@ def kodeksni_olish(kodeks: dict) -> list:
         if t and len(t) < 160 and not tozalash(t):
             el.decompose()
 
-    # 2. Endi toza qolgan xatboshilarni ketma-ket yig'ish
     qatorlar = []
     for el in asosiy.find_all(["div", "p"]):
         if el.find(["div", "p"]):
             continue
         q = tozalash(el.get_text(" ", strip=True))
         if q and not OKOZ_REGEX.search(q):
-    qatorlar.append(q)
+            qatorlar.append(q)
 
     moddalar_dict = {}
     tartib = []
@@ -104,7 +99,6 @@ def kodeksni_olish(kodeks: dict) -> list:
             saqlash(joriy)
             raqam = m.group(1)
             qoldiq = m.group(2).strip()
-            # Agar modda sarlavhasiz bo'lib, darhol uzun gap boshlansa (masalan Konstitutsiyada)
             if len(qoldiq) > 150:
                 sarlavha = f"{raqam}-modda"
                 bosh_matn = qoldiq
