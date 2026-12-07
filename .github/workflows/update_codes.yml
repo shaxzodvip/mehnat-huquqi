@@ -1,0 +1,29 @@
+name: Lex.uz kodekslarini yangilash
+
+on:
+  schedule:
+    - cron: '0 3 * * 0' # Har yakshanba soat 08:00 (Toshkent vaqti) da avtomatik ishlaydi
+  workflow_dispatch:    # Qo'lda istalgan payt "Run workflow" bosib ishlatish uchun
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Kutubxonalarni o'rnatish
+        run: pip install requests beautifulsoup4
+      - name: Lex.uz dan barcha kodekslarni yuklash
+        run: python scripts/lex_parser.py
+      - name: GitHub bazasiga saqlash
+        run: |
+          git config user.name "HuquqPro Bot"
+          git config user.email "bot@huquqpro.uz"
+          git add kodekslar/
+          git diff --staged --quiet || git commit -m "Lex.uz kodekslari avtomatik yangilandi"
+          git push
