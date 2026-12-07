@@ -68,6 +68,7 @@ def kodeksni_olish(kodeks: dict) -> list:
 
 def main():
     os.makedirs("kodekslar", exist_ok=True)
+    indeks = []
     for k in KODEKSLAR:
         try:
             moddalar = kodeksni_olish(k)
@@ -75,8 +76,17 @@ def main():
                 fayl_yoli = f"kodekslar/{k['id']}.json"
                 with open(fayl_yoli, "w", encoding="utf-8") as f:
                     json.dump({"kodeks": k["nomi"], "url": k["url"], "moddalar": moddalar}, f, ensure_ascii=False)
+                indeks.append({
+                    "id": k["id"],
+                    "nomi": k["nomi"],
+                    "url": k["url"],
+                    "soni": len(moddalar)
+                })
         except Exception as e:
             print(f"Xatolik ({k['nomi']}): {e}")
+
+    with open("kodekslar/indeks.json", "w", encoding="utf-8") as f:
+        json.dump({"kodekslar": indeks}, f, ensure_ascii=False, indent=2)
 
 if __name__ == "__main__":
     main()
