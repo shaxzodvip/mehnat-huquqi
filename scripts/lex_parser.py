@@ -22,6 +22,7 @@ BOB_REGEX = re.compile(
     r"^(?:[IVXLC]+|\d+)[\.\-\s]+(?:bob|bo[ʻ'’`]?lim)\b",
     re.IGNORECASE,
 )
+OKOZ_REGEX = re.compile(r"\b\d{2}\.\d{2}\.\d{2}\.\d{2}\b")
 
 # lex.uz interfeysidagi ortiqcha tugma va izoh matnlari
 CHIQINDI_IBORALAR = [
@@ -80,8 +81,8 @@ def kodeksni_olish(kodeks: dict) -> list:
         if el.find(["div", "p"]):
             continue
         q = tozalash(el.get_text(" ", strip=True))
-        if q:
-            qatorlar.append(q)
+        if q and not OKOZ_REGEX.search(q):
+    qatorlar.append(q)
 
     moddalar_dict = {}
     tartib = []
