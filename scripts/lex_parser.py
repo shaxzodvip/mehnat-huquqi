@@ -19,7 +19,6 @@ HEADERS = {
 
 MODDA_REGEX = re.compile(r"^(\d+(?:[-¹²³⁴⁵⁶⁷⁸⁹⁰\d]+)?)-modda\.\s*(.*)$")
 
-# Bo'lim, Qism, Bob va Paragraf (§) sarlavhalarini aniqlash
 BOLIM_REGEX = re.compile(
     r"^(?:(?:[IVXLC]+|\d+|BIRINCHI|IKKINCHI|UCHINCHI|TO[ʻ'’`]?RTINCHI|BESHINCHI|OLTINCHI|YETTINCHI|SAKKIZINCHI|TO[ʻ'’`]?QQIZINCHI|O[ʻ'’`]?NINCHI)[\.\-\s]+BO[ʻ'’`]?LIM\b.*|(?:UMUMIY|MAXSUS)\s+QISM\b.*)$",
     re.IGNORECASE,
@@ -37,6 +36,14 @@ OKOZ_REGEX = re.compile(r"\b\d{2}\.\d{2}\.\d{2}\.\d{2}\b")
 SHARH_BOSH_REGEX = re.compile(r"^(?:lex\.?uz\s+sharhi|lex\.?uz\s+шарҳи|комментарий\s+lex\.?uz)$", re.IGNORECASE)
 QARANG_REGEX = re.compile(r"^(?:qarang:|қаранг:|см\.?:|batafsil:)", re.IGNORECASE)
 
+# Qavs ichidagi barcha tahrir/o'zgartirish/to'ldirish izohlarini olib tashlash
+TAHRIR_IZOH_REGEX = re.compile(
+    r"^\(.*(?:tahririda|to[ʻ'’`]?ldirilgan|chiqarib\s+tashlangan|o[ʻ'’`]?zgartirish|"
+    r"qonunchilik\s+ma[ʻ'’`]?lumotlari\s+milliy\s+bazasi|qonun\s+hujjatlari\s+to[ʻ'’`]?plami|"
+    r"axborotnomasi|o[ʻ'’`]?rq-\d+|kuchga\s+kirish\s+sanasi).*\)\.?$",
+    re.IGNORECASE,
+)
+
 CHIQINDI_IBORALAR = [
     r"Ҳужжатга таклиф юбориш",
     r"Аудиони тинглаш",
@@ -47,16 +54,18 @@ CHIQINDI_IBORALAR = [
     r"Отправить предложение к документу",
     r"Прослушать аудио",
     r"Получить ссылку на элемент документа",
-    r"Oldingi tahrirga qarang\.?",
-    r"Keyingi tahrirga qarang\.?",
-    r"Олдинги таҳрирга қаранг\.?",
-    r"Кейинги таҳрирга қаранг\.?",
+    r"Oldingi\s+tahrirga\s+qarang\.?",
+    r"Keyingi\s+tahrirga\s+qarang\.?",
+    r"Олдинги\s+таҳрирга\s+қаранг\.?",
+    r"Кейинги\s+таҳрирга\s+қаранг\.?",
     r"\[(?:OKOZ|TSZ|ОКОЗ):.*?\]",
 ]
 CHIQINDI_REGEX = re.compile("|".join(CHIQINDI_IBORALAR), re.IGNORECASE | re.DOTALL)
 
 
 def tozalash(matn: str) -> str:
+    # Avval barcha bo'sh joy va qator tashlashlarni bitta probelga keltiramiz
+    matn = re.sub(r"\s+", " ", matn).strip()
     matn = CHIQINDI_REGEX.sub("", matn)
     matn = re.sub(r"\s+", " ", matn).strip()
     return matn
@@ -70,7 +79,6 @@ def kodeksni_olish(kodeks: dict) -> list:
 
     asosiy = soup.find(id="divCont") or soup
 
-    # 1. Yashirin tugmalar va LexUZ sharh bloklarini o'chirish
     for tag in asosiy.select(
         "script, style, button, svg, input, select, "
         ".lx_link_old, .lx_comment, .lex_comment, .act_tools, .doc_tools, "
@@ -85,7 +93,6 @@ def kodeksni_olish(kodeks: dict) -> list:
         if t and len(t) < 160 and not tozalash(t):
             el.decompose()
 
-    # 2. Toza qatorlarni yig'ish (LexUZ sharhi va Qarang: qatorlarini tashlab ketish)
     qatorlar = []
     sharh_ichida = False
 
@@ -96,6 +103,10 @@ def kodeksni_olish(kodeks: dict) -> list:
         if not q or OKOZ_REGEX.search(q):
             continue
 
+        # Qavsli tahrir izohlarini tashlab ketish
+        if TAHRIR_IZOH_REGEX.match(q):
+            continue
+
         if SHARH_BOSH_REGEX.match(q):
             sharh_ichida = True
             continue
@@ -103,14 +114,12 @@ def kodeksni_olish(kodeks: dict) -> list:
             sharh_ichida = False
             continue
         if sharh_ichida:
-            # "LexUZ sharhi" dan keyingi birinchi izoh qatorini ham o'tkazib yuborish
             sharh_ichida = False
             if len(q) < 260 and not MODDA_REGEX.match(q):
                 continue
 
         qatorlar.append(q)
 
-    # 3. Bo'lim, Bob, Paragraf va Moddalarni ajratib olish
     moddalar_dict = {}
     tartib = []
     joriy = None
@@ -118,7 +127,7 @@ def kodeksni_olish(kodeks: dict) -> list:
     joriy_bolim = ""
     joriy_bob = ""
     joriy_paragraf = ""
-    kutilayotgan_sarlavha = None  # "bolim", "bob", "paragraf"
+    kutilayotgan_sarlavha = None
 
     def saqlash(m_obj):
         if not m_obj or not m_obj["matn"].strip():
@@ -179,7 +188,6 @@ def kodeksni_olish(kodeks: dict) -> list:
         elif joriy is not None:
             joriy["matn"] = (joriy["matn"] + "\n\n" + q).strip() if joriy["matn"] else q
         elif kutilayotgan_sarlavha and len(q) < 180:
-            # Agar bo'lim/bob/paragraf nomi keyingi qatorda kelgan bo'lsa, birlashtirish
             if kutilayotgan_sarlavha == "bolim":
                 joriy_bolim = f"{joriy_bolim}. {q}"
             elif kutilayotgan_sarlavha == "bob":
