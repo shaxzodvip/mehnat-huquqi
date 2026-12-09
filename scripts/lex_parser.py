@@ -18,11 +18,24 @@ HEADERS = {
 }
 
 MODDA_REGEX = re.compile(r"^(\d+(?:[-¹²³⁴⁵⁶⁷⁸⁹⁰\d]+)?)-modda\.\s*(.*)$")
-BOB_REGEX = re.compile(
-    r"^(?:[IVXLC]+|\d+)[\.\-\s]+(?:bob|bo[ʻ'’`]?lim)\b",
+
+# Bo'lim, Qism, Bob va Paragraf (§) sarlavhalarini aniqlash
+BOLIM_REGEX = re.compile(
+    r"^(?:(?:[IVXLC]+|\d+|BIRINCHI|IKKINCHI|UCHINCHI|TO[ʻ'’`]?RTINCHI|BESHINCHI|OLTINCHI|YETTINCHI|SAKKIZINCHI|TO[ʻ'’`]?QQIZINCHI|O[ʻ'’`]?NINCHI)[\.\-\s]+BO[ʻ'’`]?LIM\b.*|(?:UMUMIY|MAXSUS)\s+QISM\b.*)$",
     re.IGNORECASE,
 )
+BOB_REGEX = re.compile(
+    r"^(?:[IVXLC]+|\d+(?:[-¹²³⁴⁵⁶⁷⁸⁹⁰\d]+)?)[\.\-\s]+BOB\b.*$",
+    re.IGNORECASE,
+)
+PARAGRAF_REGEX = re.compile(
+    r"^(?:§\s*\d+.*|\d+(?:[-¹²³⁴⁵⁶⁷⁸⁹⁰\d]+)?\s*[-–]?\s*(?:§|paragraf)\b.*)$",
+    re.IGNORECASE,
+)
+
 OKOZ_REGEX = re.compile(r"\b\d{2}\.\d{2}\.\d{2}\.\d{2}\b")
+SHARH_BOSH_REGEX = re.compile(r"^(?:lex\.?uz\s+sharhi|lex\.?uz\s+шарҳи|комментарий\s+lex\.?uz)$", re.IGNORECASE)
+QARANG_REGEX = re.compile(r"^(?:qarang:|қаранг:|см\.?:|batafsil:)", re.IGNORECASE)
 
 CHIQINDI_IBORALAR = [
     r"Ҳужжатга таклиф юбориш",
@@ -57,10 +70,11 @@ def kodeksni_olish(kodeks: dict) -> list:
 
     asosiy = soup.find(id="divCont") or soup
 
+    # 1. Yashirin tugmalar va LexUZ sharh bloklarini o'chirish
     for tag in asosiy.select(
         "script, style, button, svg, input, select, "
-        ".lx_link_old, .lx_comment, .act_tools, .doc_tools, "
-        "[class*='tool'], [class*='audio'], [class*='suggest'], [class*='btn'], [class*='menu']"
+        ".lx_link_old, .lx_comment, .lex_comment, .act_tools, .doc_tools, "
+        "[class*='comment'], [class*='tool'], [class*='audio'], [class*='suggest'], [class*='btn'], [class*='menu']"
     ):
         tag.decompose()
 
@@ -71,17 +85,40 @@ def kodeksni_olish(kodeks: dict) -> list:
         if t and len(t) < 160 and not tozalash(t):
             el.decompose()
 
+    # 2. Toza qatorlarni yig'ish (LexUZ sharhi va Qarang: qatorlarini tashlab ketish)
     qatorlar = []
+    sharh_ichida = False
+
     for el in asosiy.find_all(["div", "p"]):
         if el.find(["div", "p"]):
             continue
         q = tozalash(el.get_text(" ", strip=True))
-        if q and not OKOZ_REGEX.search(q):
-            qatorlar.append(q)
+        if not q or OKOZ_REGEX.search(q):
+            continue
 
+        if SHARH_BOSH_REGEX.match(q):
+            sharh_ichida = True
+            continue
+        if QARANG_REGEX.match(q):
+            sharh_ichida = False
+            continue
+        if sharh_ichida:
+            # "LexUZ sharhi" dan keyingi birinchi izoh qatorini ham o'tkazib yuborish
+            sharh_ichida = False
+            if len(q) < 260 and not MODDA_REGEX.match(q):
+                continue
+
+        qatorlar.append(q)
+
+    # 3. Bo'lim, Bob, Paragraf va Moddalarni ajratib olish
     moddalar_dict = {}
     tartib = []
     joriy = None
+
+    joriy_bolim = ""
+    joriy_bob = ""
+    joriy_paragraf = ""
+    kutilayotgan_sarlavha = None  # "bolim", "bob", "paragraf"
 
     def saqlash(m_obj):
         if not m_obj or not m_obj["matn"].strip():
@@ -94,9 +131,34 @@ def kodeksni_olish(kodeks: dict) -> list:
             moddalar_dict[r] = m_obj
 
     for q in qatorlar:
+        if BOLIM_REGEX.match(q):
+            saqlash(joriy)
+            joriy = None
+            joriy_bolim = q
+            joriy_bob = ""
+            joriy_paragraf = ""
+            kutilayotgan_sarlavha = "bolim"
+            continue
+
+        if BOB_REGEX.match(q):
+            saqlash(joriy)
+            joriy = None
+            joriy_bob = q
+            joriy_paragraf = ""
+            kutilayotgan_sarlavha = "bob"
+            continue
+
+        if PARAGRAF_REGEX.match(q):
+            saqlash(joriy)
+            joriy = None
+            joriy_paragraf = q
+            kutilayotgan_sarlavha = "paragraf"
+            continue
+
         m = MODDA_REGEX.match(q)
         if m:
             saqlash(joriy)
+            kutilayotgan_sarlavha = None
             raqam = m.group(1)
             qoldiq = m.group(2).strip()
             if len(qoldiq) > 150:
@@ -110,11 +172,21 @@ def kodeksni_olish(kodeks: dict) -> list:
                 "raqam": raqam,
                 "sarlavha": sarlavha,
                 "matn": bosh_matn,
+                "bolim": joriy_bolim,
+                "bob": joriy_bob,
+                "paragraf": joriy_paragraf,
             }
         elif joriy is not None:
-            if BOB_REGEX.match(q):
-                continue
             joriy["matn"] = (joriy["matn"] + "\n\n" + q).strip() if joriy["matn"] else q
+        elif kutilayotgan_sarlavha and len(q) < 180:
+            # Agar bo'lim/bob/paragraf nomi keyingi qatorda kelgan bo'lsa, birlashtirish
+            if kutilayotgan_sarlavha == "bolim":
+                joriy_bolim = f"{joriy_bolim}. {q}"
+            elif kutilayotgan_sarlavha == "bob":
+                joriy_bob = f"{joriy_bob}. {q}"
+            elif kutilayotgan_sarlavha == "paragraf":
+                joriy_paragraf = f"{joriy_paragraf}. {q}"
+            kutilayotgan_sarlavha = None
 
     saqlash(joriy)
     natija = [moddalar_dict[r] for r in tartib]
