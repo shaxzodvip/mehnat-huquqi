@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 3 * * 0' # Har yakshanba soat 08:00 (Toshkent vaqti) da avtomatik ishlaydi
   workflow_dispatch:    # Qo'lda istalgan payt "Run workflow" bosib ishlatish uchun
+  push:
+    paths:
+      - "kodekslar/royxat.json"
+  repository_dispatch:
+    types: [parse_lex_document]
 
 permissions:
   contents: write
