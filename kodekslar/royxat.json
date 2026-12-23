@@ -1,4 +1,20 @@
 [
-  { "id": "mk", "nomi": "Mehnat kodeksi", "url": "https://lex.uz/docs/-6257288", "kategoriya": "kodeks" },
-  { "id": "konstitutsiya", "nomi": "Konstitutsiya", "url": "https://lex.uz/docs/-6445145", "kategoriya": "konstitutsiya" }
+  {
+    "id": "mk",
+    "nomi": "Mehnat kodeksi",
+    "url": "https://lex.uz/docs/-6257288",
+    "kategoriya": "kodeks"
+  },
+  {
+    "id": "konstitutsiya",
+    "nomi": "Konstitutsiya",
+    "url": "https://lex.uz/docs/-6445145",
+    "kategoriya": "konstitutsiya"
+  },
+  {
+    "id": "lex_4674902",
+    "nomi": "Lex.uz hujjat #4674902",
+    "url": "https://lex.uz/docs/-4674902",
+    "kategoriya": "qonun"
+  }
 ]
