@@ -1,40 +1,23 @@
-{
-  "kodekslar": [
-    {
-      "id": "mk",
-      "nomi": "Mehnat kodeksi",
-      "url": "https://lex.uz/docs/-6257288",
-      "soni": 593
-    },
-    {
-      "id": "konstitutsiya",
-      "nomi": "Konstitutsiya",
-      "url": "https://lex.uz/docs/-6445145",
-      "soni": 155
-    },
-    {
-      "id": "ok",
-      "nomi": "Oila kodeksi",
-      "url": "https://lex.uz/docs/-104720",
-      "soni": 218
-    },
-    {
-      "id": "mjtk",
-      "nomi": "MJtK",
-      "url": "https://lex.uz/docs/-97664",
-      "soni": 336
-    },
-    {
-      "id": "ipk",
-      "nomi": "IPK",
-      "url": "https://lex.uz/docs/-3523891",
-      "soni": 346
-    },
-    {
-      "id": "ijro",
-      "nomi": "Ijro qonuni",
-      "url": "https://lex.uz/docs/-26477",
-      "soni": 90
-    }
-  ]
-}
+[
+  {
+    "id": "mk",
+    "nomi": "Mehnat kodeksi",
+    "url": "https://lex.uz/docs/-6257288",
+    "kategoriya": "kodeks",
+    "soni": 593
+  },
+  {
+    "id": "konstitutsiya",
+    "nomi": "Konstitutsiya",
+    "url": "https://lex.uz/docs/-6445145",
+    "kategoriya": "konstitutsiya",
+    "soni": 155
+  },
+  {
+    "id": "lex_4674902",
+    "nomi": "Ҳужжатга таклиф юбориш Аудиони тинглаш Ҳужжат элементидан ҳавола олиш Oʻzbekiston Respublikasining Soliq kodeksi",
+    "url": "https://lex.uz/docs/-4674902",
+    "kategoriya": "qonun",
+    "soni": 484
+  }
+]
