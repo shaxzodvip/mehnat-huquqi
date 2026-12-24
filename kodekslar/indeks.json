@@ -14,17 +14,31 @@
     "soni": 155
   },
   {
-    "id": "lex_4674902",
-    "nomi": "Ҳужжатга таклиф юбориш Аудиони тинглаш Ҳужжат элементидан ҳавола олиш Oʻzbekiston Respublikasining Soliq kodeksi",
-    "url": "https://lex.uz/docs/-4674902",
-    "kategoriya": "qonun",
-    "soni": 484
+    "id": "ok",
+    "nomi": "Oila kodeksi",
+    "url": "https://lex.uz/docs/-104720",
+    "kategoriya": "kodeks",
+    "soni": 218
   },
   {
-    "id": "lex_111453",
-    "nomi": "Ҳужжатга таклиф юбориш",
-    "url": "https://lex.uz/docs/-111453",
+    "id": "mjtk",
+    "nomi": "MJtK",
+    "url": "https://lex.uz/docs/-97664",
+    "kategoriya": "kodeks",
+    "soni": 336
+  },
+  {
+    "id": "ipk",
+    "nomi": "IPK",
+    "url": "https://lex.uz/docs/-3523891",
+    "kategoriya": "kodeks",
+    "soni": 346
+  },
+  {
+    "id": "ijro",
+    "nomi": "Ijro qonuni",
+    "url": "https://lex.uz/docs/-26477",
     "kategoriya": "qonun",
-    "soni": 292
+    "soni": 90
   }
 ]
