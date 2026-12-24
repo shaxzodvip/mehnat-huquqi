@@ -3,28 +3,12 @@
   "nomi": "Konstitutsiya",
   "url": "https://lex.uz/docs/-6445145",
   "kategoriya": "konstitutsiya",
-  "soni": 310,
+  "soni": 155,
   "moddalar": [
     {
       "raqam": "1",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "1",
-      "sarlavha": "",
       "matn": "Oʻzbekiston — boshqaruvning respublika shakliga ega boʻlgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat.\nDavlatning “Oʻzbekiston Respublikasi” va “Oʻzbekiston” degan nomlari bir maʼnoni anglatadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "2",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -40,23 +24,7 @@
     {
       "raqam": "3",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "3",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi oʻzining milliy-davlat va maʼmuriy-hududiy tuzilishini, davlat hokimiyati organlarining tizimini belgilaydi, ichki va tashqi siyosatini amalga oshiradi.\nOʻzbekistonning davlat chegarasi va hududi daxlsiz va boʻlinmasdir.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "4",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -72,23 +40,7 @@
     {
       "raqam": "5",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "5",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi qonun bilan tasdiqlanadigan oʻz davlat ramzlari — bayrogʻi, gerbi va madhiyasiga ega.\nDavlat ramzlari davlat himoyasidadir.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "6",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -104,23 +56,7 @@
     {
       "raqam": "7",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "7",
-      "sarlavha": "",
       "matn": "Xalq davlat hokimiyatining birdan-bir manbaidir.\nOʻzbekiston Respublikasida davlat hokimiyati xalq manfaatlarini koʻzlab va Oʻzbekiston Respublikasi Konstitutsiyasi hamda uning asosida qabul qilingan qonunlar vakolat bergan organlar tomonidangina amalga oshiriladi.\nKonstitutsiyada nazarda tutilmagan tartibda davlat hokimiyati vakolatlarini oʻzlashtirish, hokimiyat organlari faoliyatini toʻxtatib qoʻyish yoki tugatish, hokimiyatning yangi va muvoziy tarkiblarini tuzish Konstitutsiyaga xilof hisoblanadi va qonunga binoan javobgarlikka tortishga asos boʻladi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "8",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -136,23 +72,7 @@
     {
       "raqam": "9",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "9",
-      "sarlavha": "",
       "matn": "Jamiyat va davlat hayotining eng muhim masalalari xalq muhokamasiga taqdim etiladi, umumxalq ovoziga — referendumga qoʻyiladi.\nOʻzbekiston Respublikasida referendum oʻtkazish tartibi qonun bilan belgilanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "10",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -168,23 +88,7 @@
     {
       "raqam": "11",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "11",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi davlat hokimiyatining tizimi — hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga boʻlinishi prinsipiga asoslanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "12",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -200,23 +104,7 @@
     {
       "raqam": "13",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "13",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasida demokratiya umuminsoniy prinsiplarga asoslanadi, ularga koʻra inson, uning hayoti, erkinligi, shaʼni, qadr-qimmati va boshqa ajralmas huquqlari oliy qadriyat hisoblanadi.\nDemokratik huquq va erkinliklar Konstitutsiya va qonunlar bilan himoya qilinadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "14",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -232,23 +120,7 @@
     {
       "raqam": "15",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "15",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasida Oʻzbekiston Respublikasi Konstitutsiyasi va qonunlarining ustunligi soʻzsiz tan olinadi.\nOʻzbekiston Respublikasi Konstitutsiyasi mamlakatning butun hududida oliy yuridik kuchga ega, toʻgʻridan-toʻgʻri amal qiladi va yagona huquqiy makonning asosini tashkil etadi. Alohida hududlarda Oʻzbekiston Respublikasining Konstitutsiyaviy Qonuni bilan yagona huquqiy makon doirasida maxsus huquqiy rejim oʻrnatilishi mumkin.\n(15-moddaning ikkinchi qismi Oʻzbekiston Respublikasining 2026-yil 13-iyuldagi OʻRQ-1158-sonli Konstitutsiyaviy Qonuni tahririda — Qonunchilik maʼlumotlari milliy bazasi, 14.07.2026-y., 03/26/1158/0727-son. Kuchga kirish sanasi — 2026-yil 25-iyul)\nOʻzbekiston Respublikasining xalqaro shartnomalari xalqaro huquqning umumeʼtirof etilgan prinsip va normalari bilan bir qatorda Oʻzbekiston Respublikasi huquqiy tizimining tarkibiy qismidir.\nAgar Oʻzbekiston Respublikasining xalqaro shartnomasida Oʻzbekiston Respublikasining qonunida nazarda tutilganidan boshqacha qoidalar belgilangan boʻlsa, Oʻzbekiston Respublikasining xalqaro shartnomasi qoidalari qoʻllaniladi.\nDavlat va uning organlari, boshqa tashkilotlar, mansabdor shaxslar, fuqarolik jamiyati institutlari hamda fuqarolar Konstitutsiya va qonunlarga muvofiq ish yuritadilar.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "16",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -264,23 +136,7 @@
     {
       "raqam": "17",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "17",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi xalqaro munosabatlarning toʻla huquqli subyektidir.\nOʻzbekistonning tashqi siyosati davlatlarning suveren tengligi, kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik, chegaralarning buzilmasligi, davlatlarning hududiy yaxlitligi, nizolarni tinch yoʻl bilan hal etish, boshqa davlatlarning ichki ishlariga aralashmaslik prinsiplariga hamda xalqaro huquqning umumeʼtirof etilgan boshqa prinsip va normalariga asoslanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "18",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -296,23 +152,7 @@
     {
       "raqam": "19",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "19",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasida insonning huquq va erkinliklari xalqaro huquqning umumeʼtirof etilgan normalariga binoan hamda ushbu Konstitutsiyaga muvofiq eʼtirof etiladi va kafolatlanadi. Inson huquq va erkinliklari har kimga tugʻilganidan boshlab tegishli boʻladi.\nOʻzbekiston Respublikasida barcha fuqarolar bir xil huquq va erkinliklarga ega boʻlib, jinsi, irqi, millati, tili, dini, eʼtiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeyidan qatʼi nazar, qonun oldida tengdirlar.\nImtiyozlar faqat qonunga muvofiq belgilanadi va ijtimoiy adolat prinsiplariga mos boʻlishi shart.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "20",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -328,23 +168,7 @@
     {
       "raqam": "21",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "21",
-      "sarlavha": "",
       "matn": "Har bir inson oʻz shaxsini erkin kamol toptirish huquqiga ega. Hech kimga uning roziligisiz qonunchilikda belgilanmagan majburiyat yuklatilishi mumkin emas.\nInson oʻz huquq va erkinliklarini amalga oshirishda boshqa shaxslarning, jamiyat hamda davlatning huquqlari, erkinliklari va qonuniy manfaatlariga putur yetkazmasligi shart.\nInsonning huquq va erkinliklari faqat qonunga muvofiq va faqat konstitutsiyaviy tuzumni, aholining sogʻligʻini, ijtimoiy axloqni, boshqa shaxslarning huquq va erkinliklarini himoya qilish, jamoat xavfsizligini hamda jamoat tartibini taʼminlash maqsadida zarur boʻlgan doirada cheklanishi mumkin.\nVI bob. Fuqarolik",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "22",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -360,23 +184,7 @@
     {
       "raqam": "23",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "23",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi oʻz hududida ham, uning tashqarisida ham oʻz fuqarolarini himoya qilish va ularga homiylik koʻrsatishni kafolatlaydi.\nOʻzbekiston Respublikasi fuqarosi Oʻzbekistondan tashqariga majburiy chiqarib yuborilishi yoki boshqa davlatga berib yuborilishi mumkin emas.\nDavlat xorijda yashayotgan vatandoshlar bilan aloqalarni saqlab qolish hamda rivojlantirish toʻgʻrisida xalqaro huquq normalariga muvofiq gʻamxoʻrlik qiladi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "24",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -392,23 +200,7 @@
     {
       "raqam": "25",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "25",
-      "sarlavha": "",
       "matn": "Yashash huquqi har bir insonning ajralmas huquqidir va u qonun bilan muhofaza qilinadi. Inson hayotiga suiqasd qilish eng ogʻir jinoyatdir.\nOʻzbekiston Respublikasida oʻlim jazosi taqiqlanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "26",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -424,23 +216,7 @@
     {
       "raqam": "27",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "27",
-      "sarlavha": "",
       "matn": "Har kim erkinlik va shaxsiy daxlsizlik huquqiga ega.\nHech kim qonunga asoslanmagan holda hibsga olinishi, ushlab turilishi, qamoqqa olinishi, qamoqda saqlanishi yoki uning ozodligi boshqacha tarzda cheklanishi mumkin emas.\nHibsga olishga, qamoqqa olishga va qamoqda saqlashga faqat sudning qaroriga koʻra yoʻl qoʻyiladi. Shaxs sudning qarorisiz qirq sakkiz soatdan ortiq muddat ushlab turilishi mumkin emas.\nShaxsni ushlash chogʻida unga tushunarli tilda uning huquqlari va ushlab turilishi asoslari tushuntirilishi shart.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "28",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -456,23 +232,7 @@
     {
       "raqam": "29",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "29",
-      "sarlavha": "",
       "matn": "Har kimga malakali yuridik yordam olish huquqi kafolatlanadi. Qonunda nazarda tutilgan hollarda yuridik yordam davlat hisobidan koʻrsatiladi.\nHar bir shaxs jinoyat protsessining har qanday bosqichida, shaxs ushlanganida esa uning harakatlanish erkinligi huquqi amalda cheklangan paytdan eʼtiboran oʻz tanloviga koʻra advokat yordamidan foydalanish huquqiga ega.\nGumon qilinuvchi, ayblanuvchi yoki sudlanuvchi ayblovning mohiyati va asoslari toʻgʻrisida xabardor qilinish, unga qarshi yoki uning foydasiga guvohlik berayotgan shaxslarning soʻroq qilinishini talab etish, tarjimon yordamidan foydalanish huquqiga ega.\nQonunni buzgan holda olingan dalillardan odil sudlovni amalga oshirish chogʻida foydalanishga yoʻl qoʻyilmaydi.\nJinoyat uchun hukm qilingan har kim qonunda belgilangan tartibda hukmning yuqori turuvchi sud tomonidan qayta koʻrib chiqilishi huquqiga, shuningdek afv etish yoki jazoni yengillashtirish toʻgʻrisida iltimos qilish huquqiga ega.\nHuquqbuzarliklardan jabrlanganlarning huquqlari qonun bilan muhofaza qilinadi. Davlat jabrlanganlarga himoyalanishni va odil sudlovdan foydalanishni taʼminlaydi, ularga yetkazilgan zararning oʻrni qoplanishi uchun shart-sharoitlar yaratadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "30",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -488,23 +248,7 @@
     {
       "raqam": "31",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "31",
-      "sarlavha": "",
       "matn": "Har bir inson shaxsiy hayotining daxlsizligi, shaxsiy va oilaviy sirga ega boʻlish, oʻz shaʼni va qadr-qimmatini himoya qilish huquqiga ega.\nHar kim yozishmalari, telefon orqali soʻzlashuvlari, pochta, elektron va boshqa xabarlari sir saqlanishi huquqiga ega. Ushbu huquqning cheklanishiga faqat qonunga muvofiq va sudning qaroriga asosan yoʻl qoʻyiladi.\nHar kim oʻz shaxsiga doir maʼlumotlarning himoya qilinishi huquqiga, shuningdek notoʻgʻri maʼlumotlarning tuzatilishini, oʻzi toʻgʻrisida qonunga xilof yoʻl bilan toʻplangan yoki huquqiy asoslarga ega boʻlmay qolgan maʼlumotlarning yoʻq qilinishini talab qilish huquqiga ega.\nHar kim uy-joy daxlsizligi huquqiga ega.\nHech kim uy-joyga unda yashovchi shaxslarning xohishiga qarshi kirishi mumkin emas. Uy-joyga kirishga, shuningdek unda olib qoʻyishni va koʻzdan kechirishni oʻtkazishga faqat qonunda nazarda tutilgan hollarda va tartibda yoʻl qoʻyiladi. Uy-joyda tintuv oʻtkazishga faqat qonunga muvofiq va sudning qaroriga asosan yoʻl qoʻyiladi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "32",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -520,23 +264,7 @@
     {
       "raqam": "33",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "33",
-      "sarlavha": "",
       "matn": "Har kim fikrlash, soʻz va eʼtiqod erkinligi huquqiga ega.\nHar kim istalgan axborotni izlash, olish va tarqatish huquqiga ega.\nDavlat Internet jahon axborot tarmogʻidan foydalanishni taʼminlash uchun shart-sharoitlar yaratadi.\nAxborotni izlash, olish va tarqatishga boʻlgan huquqni cheklashga faqat qonunga muvofiq hamda faqat konstitutsiyaviy tuzumni, aholining sogʻligʻini, ijtimoiy axloqni, boshqa shaxslarning huquq va erkinliklarini himoya qilish, jamoat xavfsizligini hamda jamoat tartibini taʼminlash, shuningdek davlat sirlari yoki qonun bilan qoʻriqlanadigan boshqa sir oshkor etilishining oldini olish maqsadida zarur boʻlgan doirada yoʻl qoʻyiladi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "34",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -552,23 +280,7 @@
     {
       "raqam": "35",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "35",
-      "sarlavha": "",
       "matn": "Hamma uchun vijdon erkinligi kafolatlanadi. Har kim xohlagan dinga eʼtiqod qilish yoki hech qaysi dinga eʼtiqod qilmaslik huquqiga ega. Diniy qarashlarni majburan singdirishga yoʻl qoʻyilmaydi.\nVIII bob. Siyosiy huquqlar",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "36",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -584,23 +296,7 @@
     {
       "raqam": "37",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "37",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasining fuqarolari davlat xizmatiga kirishda teng huquqqa egadirlar.\nDavlat xizmatini oʻtash bilan bogʻliq cheklovlar qonun bilan belgilanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "38",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -616,23 +312,7 @@
     {
       "raqam": "39",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "39",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi fuqarolari kasaba uyushmalariga, siyosiy partiyalarga va boshqa jamoat birlashmalariga uyushish, ommaviy harakatlarda ishtirok etish huquqiga egadirlar.\nSiyosiy partiyalarda, jamoat birlashmalarida, ommaviy harakatlarda, shuningdek davlat hokimiyati vakillik organlarida ozchilikni tashkil etuvchi muxolifatchi shaxslarning huquqlari, erkinliklari va qadr-qimmatini hech kim kamsitishi mumkin emas.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "40",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -648,23 +328,7 @@
     {
       "raqam": "41",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "41",
-      "sarlavha": "",
       "matn": "Har bir shaxs mulkdor boʻlishga haqli.\nBank operatsiyalarining, omonatlarning va hisobvaraqlarning sir tutilishi, shuningdek meros huquqi qonun bilan kafolatlanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "42",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -680,23 +344,7 @@
     {
       "raqam": "43",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "43",
-      "sarlavha": "",
       "matn": "Davlat fuqarolarning bandligini taʼminlash, ularni ishsizlikdan himoya qilish, shuningdek kambagʻallikni qisqartirish choralarini koʻradi.\nDavlat fuqarolarning kasbiy tayyorgarligini va qayta tayyorlanishini tashkil etadi hamda ragʻbatlantiradi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "44",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -712,23 +360,7 @@
     {
       "raqam": "45",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "45",
-      "sarlavha": "",
       "matn": "Har kim dam olish huquqiga ega.\nYollanib ishlovchilarga dam olish huquqi ish vaqtining davomiyligini, dam olish va ishlanmaydigan bayram kunlarini, haq toʻlanadigan har yilgi mehnat taʼtilini belgilash orqali taʼminlanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "46",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -744,23 +376,7 @@
     {
       "raqam": "47",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "47",
-      "sarlavha": "",
       "matn": "Har kim uy-joyli boʻlish huquqiga ega.\nHech kim sudning qarorisiz va qonunga zid tarzda uy-joyidan mahrum etilishi mumkin emas. Uy-joyidan mahrum etilgan mulkdorga uy-joyning qiymati hamda u koʻrgan zararlarning oʻrni qonunda nazarda tutilgan hollarda va tartibda oldindan hamda teng qiymatda qoplanishi taʼminlanadi.\nDavlat uy-joy qurilishini ragʻbatlantiradi va uy-joyga boʻlgan huquqning amalga oshirilishi uchun shart-sharoitlar yaratadi.\nAholining ijtimoiy jihatdan ehtiyojmand toifalarini uy-joy bilan taʼminlash tartibi qonun bilan belgilanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "48",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -776,23 +392,7 @@
     {
       "raqam": "49",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "49",
-      "sarlavha": "",
       "matn": "Har kim qulay atrof-muhitga, uning holati toʻgʻrisidagi ishonchli axborotga ega boʻlish huquqiga ega.\nDavlat fuqarolarning ekologik huquqlarini taʼminlash va atrof-muhitga zararli taʼsir koʻrsatilishiga yoʻl qoʻymaslik maqsadida shaharsozlik faoliyati sohasida jamoatchilik nazoratini amalga oshirish uchun shart-sharoitlar yaratadi.\nShaharsozlik hujjatlarining loyihalari qonunda belgilangan tartibda jamoatchilik muhokamasidan oʻtkaziladi.\nDavlat barqaror rivojlanish prinsipiga muvofiq, atrof-muhitni yaxshilash, tiklash va muhofaza qilish, ekologik muvozanatni saqlash boʻyicha chora-tadbirlarni amalga oshiradi.\nDavlat Orolboʻyi mintaqasining ekologik tizimini muhofaza qilish hamda tiklash, mintaqani ijtimoiy va iqtisodiy jihatdan rivojlantirish yuzasidan choralar koʻradi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "50",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -808,23 +408,7 @@
     {
       "raqam": "51",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "51",
-      "sarlavha": "",
       "matn": "Fuqarolar davlat taʼlim tashkilotlarida tanlov asosida davlat hisobidan oliy maʼlumot olishga haqli.\nOliy taʼlim tashkilotlari qonunga muvofiq akademik erkinlik, oʻzini oʻzi boshqarish, tadqiqotlar oʻtkazish va oʻqitish erkinligi huquqiga ega.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "52",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -840,23 +424,7 @@
     {
       "raqam": "53",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "53",
-      "sarlavha": "",
       "matn": "Har kimga ilmiy, texnikaviy va badiiy ijod erkinligi, madaniyat yutuqlaridan foydalanish huquqi kafolatlanadi. Intellektual mulk qonun bilan muhofaza qilinadi.\nDavlat jamiyatning madaniy, ilmiy va texnikaviy rivojlanishi haqida gʻamxoʻrlik qiladi.\nX bob. Inson hamda fuqaroning huquq va erkinliklari kafolatlari",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "54",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -872,23 +440,7 @@
     {
       "raqam": "55",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "55",
-      "sarlavha": "",
       "matn": "Har kim oʻz huquq va erkinliklarini qonunda taqiqlanmagan barcha usullar bilan himoya qilishga haqli.\nHar kimga oʻz huquq va erkinliklarini sud orqali himoya qilish, davlat organlarining hamda boshqa tashkilotlarning, ular mansabdor shaxslarining qonunga xilof qarorlari, harakatlari va harakatsizligi ustidan sudga shikoyat qilish huquqi kafolatlanadi.\nHar kimga buzilgan huquq va erkinliklarini tiklash uchun uning ishi qonunda belgilangan muddatlarda vakolatli, mustaqil hamda xolis sud tomonidan koʻrib chiqilishi huquqi kafolatlanadi.\nHar kim Oʻzbekiston Respublikasining qonunchiligiga va xalqaro shartnomalariga muvofiq, agar davlatning huquqiy himoyaga doir barcha ichki vositalaridan foydalanib boʻlingan boʻlsa, insonning huquq va erkinliklarini himoya qiluvchi xalqaro organlarga murojaat etishga haqli.\nHar kim davlat organlarining yoxud ular mansabdor shaxslarining qonunga xilof qarorlari, harakatlari yoki harakatsizligi tufayli yetkazilgan zararning oʻrni davlat tomonidan qoplanishi huquqiga ega.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "56",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -904,23 +456,7 @@
     {
       "raqam": "57",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "57",
-      "sarlavha": "",
       "matn": "Mehnatga layoqatsiz va yolgʻiz keksalar, nogironligi boʻlgan shaxslar hamda aholining ijtimoiy jihatdan ehtiyojmand boshqa toifalarining huquqlari davlat himoyasidadir.\nDavlat aholining ijtimoiy jihatdan ehtiyojmand toifalarining turmush sifatini oshirishga, jamiyat va davlat hayotida toʻlaqonli ishtirok etishi uchun ularga shart-sharoitlar yaratishga hamda ularning asosiy hayotiy ehtiyojlarini mustaqil ravishda taʼminlash imkoniyatlarini kengaytirishga qaratilgan choralarni koʻradi.\nDavlat nogironligi boʻlgan shaxslarning ijtimoiy, iqtisodiy va madaniy sohalar obyektlari va xizmatlaridan toʻlaqonli foydalanishi uchun shart-sharoitlar yaratadi, ularning ishga joylashishiga, taʼlim olishiga koʻmaklashadi, ularga zarur boʻlgan axborotni toʻsqinliksiz olish imkoniyatini taʼminlaydi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "58",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -936,23 +472,7 @@
     {
       "raqam": "59",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "59",
-      "sarlavha": "",
       "matn": "Barcha fuqarolar Konstitutsiyada belgilab qoʻyilgan burchlarini bajaradilar.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "60",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -968,23 +488,7 @@
     {
       "raqam": "61",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "61",
-      "sarlavha": "",
       "matn": "Fuqarolar Oʻzbekiston xalqining tarixiy, maʼnaviy, madaniy, ilmiy va tabiiy merosini asrab-avaylashi shart.\nTarixiy, maʼnaviy, madaniy, ilmiy va tabiiy meros davlat tomonidan muhofaza qilinadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "62",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1000,23 +504,7 @@
     {
       "raqam": "63",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "63",
-      "sarlavha": "",
       "matn": "Fuqarolar qonun bilan belgilangan soliqlar va yigʻimlarni toʻlashi shart.\nSoliq va yigʻimlar adolatli boʻlishi hamda fuqarolarning konstitutsiyaviy huquqlarini amalga oshirishiga toʻsqinlik qilmasligi kerak.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "64",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1032,23 +520,7 @@
     {
       "raqam": "65",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "65",
-      "sarlavha": "",
       "matn": "Fuqarolar farovonligini oshirishga qaratilgan Oʻzbekiston iqtisodiyotining negizini xilma-xil shakllardagi mulk tashkil etadi. Davlat bozor munosabatlarini rivojlantirish va halol raqobat uchun shart-sharoitlar yaratadi, isteʼmolchilarning huquqlari ustuvorligini hisobga olgan holda iqtisodiy faoliyat, tadbirkorlik va mehnat qilish erkinligini kafolatlaydi.\nOʻzbekiston Respublikasida barcha mulk shakllarining teng huquqliligi va huquqiy jihatdan himoya qilinishi taʼminlanadi.\nXususiy mulk daxlsizdir. Mulkdor oʻz mol-mulkidan qonunda nazarda tutilgan hollardan va tartibdan tashqari hamda sudning qaroriga asoslanmagan holda mahrum etilishi mumkin emas.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "66",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1064,23 +536,7 @@
     {
       "raqam": "67",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "67",
-      "sarlavha": "",
       "matn": "Davlat qulay investitsiyaviy va ishbilarmonlik muhitini taʼminlaydi.\nTadbirkorlar qonunchilikka muvofiq har qanday faoliyatni amalga oshirishga va oʻz faoliyati yoʻnalishlarini mustaqil ravishda tanlashga haqli.\nOʻzbekiston Respublikasi hududida iqtisodiy makon birligi, tovarlar, xizmatlar, mehnat resurslari va moliyaviy mablagʻlarning erkin harakatlanishi kafolatlanadi.\nMonopol faoliyat qonun bilan tartibga solinadi va cheklanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "68",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1096,23 +552,7 @@
     {
       "raqam": "69",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "69",
-      "sarlavha": "",
       "matn": "Fuqarolik jamiyati institutlari, shu jumladan jamoat birlashmalari va boshqa nodavlat notijorat tashkilotlari, fuqarolarning oʻzini oʻzi boshqarish organlari, ommaviy axborot vositalari fuqarolik jamiyatining asosini tashkil etadi.\nFuqarolik jamiyati institutlarining faoliyati qonunga muvofiq amalga oshiriladi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "70",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1128,23 +568,7 @@
     {
       "raqam": "71",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "71",
-      "sarlavha": "",
       "matn": "Konstitutsiyaviy tuzumni zoʻrlik bilan oʻzgartirishni maqsad qilib qoʻyuvchi, Oʻzbekistonning davlat suverenitetiga, hududiy yaxlitligiga va xavfsizligiga qarshi chiquvchi, urushni, ijtimoiy, milliy, irqiy hamda diniy adovatni targʻib qiluvchi, fuqarolarning konstitutsiyaviy huquqlari va erkinliklariga, aholining sogʻligʻiga, ijtimoiy axloqqa tajovuz qiluvchi siyosiy partiyalarning, boshqa nodavlat notijorat tashkilotlarining, shuningdek milliy va diniy belgilariga koʻra siyosiy partiyalarning, harbiylashtirilgan birlashmalarning tashkil etilishi va faoliyati taqiqlanadi.\nMaxfiy jamiyatlar va birlashmalar tashkil etish taqiqlanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "72",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1160,23 +584,7 @@
     {
       "raqam": "73",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "73",
-      "sarlavha": "",
       "matn": "Kasaba uyushmalari xodimlarning ijtimoiy-iqtisodiy huquqlarini va manfaatlarini ifoda etadilar va himoya qiladilar. Kasaba uyushmalariga aʼzo boʻlish ixtiyoriydir.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "74",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1192,23 +600,7 @@
     {
       "raqam": "75",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "75",
-      "sarlavha": "",
       "matn": "Diniy tashkilotlar davlatdan ajratilgan hamda qonun oldida tengdirlar. Davlat diniy tashkilotlarning faoliyatiga aralashmaydi.\nDavlat qonunda belgilangan tartibda faoliyat koʻrsatayotgan diniy tashkilotlar faoliyatining erkinligini kafolatlaydi.\nXIV bob. Oila, bolalar va yoshlar",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "76",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1224,23 +616,7 @@
     {
       "raqam": "77",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "77",
-      "sarlavha": "",
       "matn": "Ota-onalar va ularning oʻrnini bosuvchi shaxslar oʻz farzandlarini voyaga yetguniga qadar boqishi, ularning tarbiyasi, taʼlim olishi, sogʻlom, toʻlaqonli va har tomonlama kamol topishi xususida gʻamxoʻrlik qilishga majburdirlar.\nDavlat va jamiyat yetim bolalarni hamda ota-onasining vasiyligidan mahrum boʻlgan bolalarni boqishni, tarbiyalashni, ularning taʼlim olishini, sogʻlom, toʻlaqonli va har tomonlama kamol topishini taʼminlaydi, shu maqsadda xayriya faoliyatini ragʻbatlantiradi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "78",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1256,23 +632,7 @@
     {
       "raqam": "79",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "79",
-      "sarlavha": "",
       "matn": "Davlat yoshlarning shaxsiy, siyosiy, iqtisodiy, ijtimoiy, madaniy, ekologik huquqlari himoya qilinishini taʼminlaydi, ularning jamiyat va davlat hayotida faol ishtirok etishini ragʻbatlantiradi.\nDavlat yoshlarning intellektual, ijodiy, jismoniy va axloqiy jihatdan shakllanishi hamda rivojlanishi uchun, ularning taʼlim olishga, sogʻligʻini saqlashga, uy-joyga, ishga joylashishga, bandlik va dam olishga boʻlgan huquqlarini amalga oshirish uchun shart-sharoitlar yaratadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "80",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1288,23 +648,7 @@
     {
       "raqam": "81",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "81",
-      "sarlavha": "",
       "matn": "Ommaviy axborot vositalari erkindir va qonunga muvofiq ish olib boradilar.\nDavlat ommaviy axborot vositalari faoliyatining erkinligini, ularning axborotni izlash, olish, undan foydalanish va uni tarqatishga boʻlgan huquqlari amalga oshirilishini kafolatlaydi.\nOmmaviy axborot vositalari oʻzi taqdim etadigan axborotning ishonchliligi uchun javobgardir.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "82",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1320,23 +664,7 @@
     {
       "raqam": "83",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "83",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar, ovullar, shuningdek Qoraqalpogʻiston Respublikasidan iborat.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "84",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1352,23 +680,7 @@
     {
       "raqam": "85",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "85",
-      "sarlavha": "",
       "matn": "Suveren Qoraqalpogʻiston Respublikasi Oʻzbekiston Respublikasi tarkibiga kiradi.\nQoraqalpogʻiston Respublikasining suvereniteti Oʻzbekiston Respublikasi tomonidan muhofaza etiladi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "86",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1384,23 +696,7 @@
     {
       "raqam": "87",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "87",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi qonunlari Qoraqalpogʻiston Respublikasi hududida ham majburiydir.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "88",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1416,23 +712,7 @@
     {
       "raqam": "89",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "89",
-      "sarlavha": "",
       "matn": "Qoraqalpogʻiston Respublikasi Oʻzbekiston Respublikasi tarkibidan Qoraqalpogʻiston Respublikasi xalqining umumiy referendumi asosida ajralib chiqish huquqiga ega.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "90",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1448,23 +728,7 @@
     {
       "raqam": "91",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "91",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasining Oliy Majlisi oliy davlat vakillik organi boʻlib, qonun chiqaruvchi hokimiyatni amalga oshiradi.\nOʻzbekiston Respublikasi Oliy Majlisi ikki palatadan — Qonunchilik palatasi (quyi palata) va Senatdan (yuqori palata) iborat.\nOʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati vakolat muddati — besh yil.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "92",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1480,23 +744,7 @@
     {
       "raqam": "93",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "93",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birgalikdagi vakolatlari quyidagilardan iborat:\n1) Oʻzbekiston Respublikasining Konstitutsiyasini qabul qilish, unga oʻzgartirish va qoʻshimchalar kiritish;\n2) Oʻzbekiston Respublikasining konstitutsiyaviy qonunlarini, qonunlarini qabul qilish, ularga oʻzgartirish va qoʻshimchalar kiritish;\n3) xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish;\n4) Oʻzbekiston Respublikasining referendumini oʻtkazish toʻgʻrisida va uni oʻtkazish sanasini tayinlash haqida qaror qabul qilish;\n5) Oʻzbekiston Respublikasi ichki va tashqi siyosatining asosiy yoʻnalishlarini belgilash hamda davlat strategik dasturlarini qabul qilish;\n6) Oʻzbekiston Respublikasi qonun chiqaruvchi, ijro etuvchi hamda sud hokimiyati organlarining tizimini va vakolatlarini belgilash;\n7) Oʻzbekiston Respublikasi tarkibiga yangi davlat tuzilmalarini qabul qilish va ularning Oʻzbekiston Respublikasi tarkibidan chiqishi haqidagi qarorlarni tasdiqlash;\n8) bojxona, valyuta va kredit ishlarini qonun yoʻli bilan tartibga solish;\n9) Oʻzbekiston Respublikasi Vazirlar Mahkamasining taqdimiga binoan Oʻzbekiston Respublikasining Davlat budjetini qabul qilish, unga oʻzgartirish va qoʻshimchalar kiritish;\n10) Oʻzbekiston Respublikasi davlat qarzining eng yuqori miqdorini belgilash;\n11) soliqlar va boshqa majburiy toʻlovlarni joriy qilish;\n12) Oʻzbekiston Respublikasining maʼmuriy-hududiy tuzilishi masalalarini qonun yoʻli bilan tartibga solish, chegaralarini oʻzgartirish;\n13) tumanlar, shaharlar, viloyatlarni tashkil etish, tugatish, ularning nomini hamda chegaralarini oʻzgartirish;\n14) davlat mukofotlari va unvonlarini taʼsis etish;\n15) Oʻzbekiston Respublikasi Markaziy saylov komissiyasini tuzish;\n16) Oʻzbekiston Respublikasi Oliy Majlisining Inson huquqlari boʻyicha vakilini va uning oʻrinbosarini saylash;\n17) Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasiga hujum qilinganda yoki tajovuzdan bir-birini mudofaa qilish yuzasidan tuzilgan shartnoma majburiyatlarini bajarish zaruriyati tugʻilganda urush holati eʼlon qilish toʻgʻrisidagi farmonini tasdiqlash;\n18) Oʻzbekiston Respublikasi Prezidentining umumiy yoki qisman safarbarlik eʼlon qilish, favqulodda holat joriy etish, uning amal qilishini uzaytirish yoki tugatish toʻgʻrisidagi farmonlarini tasdiqlash;\n19) Oʻzbekiston Respublikasida korrupsiyaga qarshi kurashish toʻgʻrisidagi har yilgi milliy maʼruzani eshitish;\n20) parlament tekshiruvini oʻtkazish;\n21) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshirish.\nPalatalarning birgalikdagi vakolatlariga kiradigan masalalar, qoida tariqasida, avval Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasida, soʻngra Senatida koʻrib chiqiladi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "94",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1512,23 +760,7 @@
     {
       "raqam": "95",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "95",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Oliy Majlisining Senati mutlaq vakolatlari quyidagilardan iborat:\n1) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Konstitutsiyaviy sudini, Oliy sudini, Sudyalar oliy kengashini, respublika korrupsiyaga qarshi kurashish organining rahbarini va respublika monopoliyaga qarshi organining rahbarini saylash;\n2) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Bosh prokurori va Oʻzbekiston Respublikasi Hisob palatasi raisi lavozimlariga nomzodlarni koʻrib chiqish hamda maʼqullash;\n3) Oʻzbekiston Respublikasi Prezidenti tomonidan taklif etilgan Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati raisi lavozimiga nomzod yuzasidan maslahatlashuvlar oʻtkazish;\n4) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasining chet davlatlardagi va xalqaro tashkilotlar huzuridagi diplomatik hamda boshqa vakolatxonalari rahbarlarini tayinlash va ularni lavozimidan ozod etish;\n5) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Markaziy banki boshqaruvining raisini tayinlash va uni lavozimidan ozod etish;\n6) Oʻzbekiston Respublikasi Prezidentining vazirliklarni va boshqa respublika ijro etuvchi hokimiyat organlarini tuzish hamda tugatish toʻgʻrisidagi farmonlarini tasdiqlash;\n7) Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan amnistiya toʻgʻrisidagi hujjatlarni qabul qilish;\n8) Oʻzbekiston Respublikasi Bosh prokurorining, Oʻzbekiston Respublikasi Markaziy banki boshqaruvi raisining hisobotlarini eshitish;\n9) Oʻzbekiston Respublikasining chet davlatlardagi va xalqaro tashkilotlar huzuridagi diplomatik hamda boshqa vakolatxonalari rahbarlarining oʻz faoliyati masalalari boʻyicha hisobotlarini eshitish;\n10) davlat organlarining mansabdor shaxslariga parlament soʻrovini yuborish va parlament nazoratining boshqa shakllarini amalga oshirish;\n11) mahalliy davlat hokimiyati vakillik organlariga oʻz faoliyatini amalga oshirishda koʻmaklashish;\n12) mahalliy davlat hokimiyati vakillik organlarining qarorlarini, ular qonunchilik normalariga muvofiq boʻlmagan taqdirda, bekor qilish;\n13) Oʻzbekiston Respublikasi Oliy Majlisining Senati Raisini va uning oʻrinbosarlarini, qoʻmitalarning raislari va ularning oʻrinbosarlarini saylash;\n14) Oʻzbekiston Respublikasi Bosh prokurorining taqdimiga binoan Oʻzbekiston Respublikasi Oliy Majlisining Senati aʼzosini daxlsizlik huquqidan mahrum etish toʻgʻrisidagi masalalarni hal etish;\n15) oʻz faoliyatini tashkil etish va palataning ichki tartib-qoidalari bilan bogʻliq masalalar yuzasidan qarorlar qabul qilish;\n16) siyosiy, ijtimoiy-iqtisodiy hayot sohasidagi u yoki bu masalalar yuzasidan, shuningdek davlat ichki va tashqi siyosati masalalari yuzasidan qarorlar qabul qilish;\n17) Qonunchilik palatasi tarqatib yuborilgan davrda Oʻzbekiston Respublikasi Oliy Majlisining qonunlarni qabul qilishga doir vakolatlarini bajarish, bundan Konstitutsiya va konstitutsiyaviy qonunlar mustasno;\n18) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshirish.\nOʻzbekiston Respublikasi Oliy Majlisining Senati oʻzini oʻzi tarqatib yuborish toʻgʻrisida senatorlar umumiy sonining kamida uchdan ikki qismidan iborat koʻpchilik ovozi bilan qaror qabul qilishi mumkin.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "96",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1544,23 +776,7 @@
     {
       "raqam": "97",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "97",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati oʻz vakolatlariga kiritilgan masalalar yuzasidan qarorlar qabul qiladi.\nOʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining qarorlari Qonunchilik palatasi deputatlari yoki Senat aʼzolari umumiy sonining koʻpchilik ovozi bilan qabul qilinadi, ushbu Konstitutsiyada nazarda tutilgan hollar bundan mustasno.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "98",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1576,23 +792,7 @@
     {
       "raqam": "99",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "99",
-      "sarlavha": "",
       "matn": "Qonun Qonunchilik palatasi tomonidan qabul qilinib, Senat tomonidan maʼqullanib, Oʻzbekiston Respublikasi Prezidenti tomonidan imzolangach va qonunda belgilangan tartibda rasmiy manbalarda eʼlon qilingach, yuridik kuchga ega boʻladi.\nOʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi tomonidan qabul qilingan qonun qabul qilingan kundan eʼtiboran oʻn kundan kechiktirmay Oʻzbekiston Respublikasi Oliy Majlisining Senatiga yuboriladi.\nQonun Oʻzbekiston Respublikasi Oliy Majlisining Senati tomonidan oltmish kun ichida koʻrib chiqiladi va maʼqullangan taqdirda, imzolanishi va eʼlon qilinishi uchun Oʻzbekiston Respublikasi Prezidentiga oʻn kundan kechiktirmay yuboriladi.\nAgar Oʻzbekiston Respublikasi Oliy Majlisining Senati qonunni maʼqullash yoki rad etish toʻgʻrisida oltmish kun ichida qaror qabul qilmasa, Qonunchilik palatasi tomonidan qonun imzolanishi va eʼlon qilinishi uchun Oʻzbekiston Respublikasi Prezidentiga yuboriladi.\nOʻzbekiston Respublikasi Prezidenti qonunni oltmish kun ichida imzolaydi va eʼlon qiladi.\nOʻzbekiston Respublikasi Oliy Majlisining Senati tomonidan rad etilgan qonun Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasiga qaytariladi.\nAgar Oʻzbekiston Respublikasi Oliy Majlisining Senati tomonidan rad etilgan qonunni qayta koʻrib chiqishda Qonunchilik palatasi deputatlar umumiy sonining uchdan ikki qismidan iborat koʻpchilik ovozi bilan qonunni yana maʼqullasa, qonun Oʻzbekiston Respublikasi Oliy Majlisi tomonidan qabul qilingan hisoblanadi hamda imzolanishi va eʼlon qilinishi uchun Oʻzbekiston Respublikasi Prezidentiga Qonunchilik palatasi tomonidan yuboriladi.\nOʻzbekiston Respublikasi Oliy Majlisining Senati tomonidan rad etilgan qonun yuzasidan Qonunchilik palatasi va Senat yuzaga kelgan kelishmovchiliklarni bartaraf etish uchun Qonunchilik palatasi deputatlari va Senat aʼzolari orasidan tenglik asosida kelishuv komissiyasini tuzishi mumkin. Palatalar kelishuv komissiyasi takliflarini qabul qilganda qonun odatdagi tartibda koʻrib chiqilishi kerak.\nOʻzbekiston Respublikasi Prezidenti qonunni oʻz eʼtirozlari bilan Oʻzbekiston Respublikasi Oliy Majlisiga qaytarishga haqli.\nAgar qonun avvalgi qabul qilingan tahririda tegishincha Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputatlari va Senati aʼzolari umumiy sonining kamida uchdan ikki qismidan iborat koʻpchilik ovozi bilan maʼqullansa, qonun Oʻzbekiston Respublikasi Prezidenti tomonidan oʻn toʻrt kun ichida imzolanishi va eʼlon qilinishi kerak.\nQonunlarning va boshqa normativ-huquqiy hujjatlarning eʼlon qilinishi ular qoʻllanilishining majburiy shartidir.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "100",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1608,23 +808,7 @@
     {
       "raqam": "101",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "101",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Oliy Majlisining Senati oʻz tarkibidan Senat Raisi va uning oʻrinbosarlarini saylaydi. Senat Raisi Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan saylanadi.\nOʻzbekiston Respublikasi Oliy Majlisining Senati Raisi oʻrinbosarlaridan biri Qoraqalpogʻiston Respublikasining vakili boʻladi.\nOʻzbekiston Respublikasi Oliy Majlisining Senati Raisi va uning oʻrinbosarlari yashirin ovoz berish orqali senatorlar umumiy sonining koʻpchilik ovozi bilan Senat vakolati muddatiga saylanadi.\nAyni bir shaxs surunkasiga ikki muddatdan ortiq Oʻzbekiston Respublikasi Oliy Majlisi Senatining Raisi boʻlishi mumkin emas.\nOʻzbekiston Respublikasi Oliy Majlisining Senati Raisi va uning oʻrinbosarlari yashirin ovoz berish orqali senatorlar umumiy sonining uchdan ikki qismidan koʻprogʻining ovozi bilan qabul qilingan Senat qaroriga binoan muddatidan ilgari chaqirib olinishi mumkin.\nOʻzbekiston Respublikasi Oliy Majlisining Senati Raisi:\n1) Senat majlislarini chaqiradi, ularda raislik qiladi;\n2) Senat muhokamasiga kiritiladigan masalalarni tayyorlashga umumiy rahbarlik qiladi;\n3) Senat qoʻmitalari va komissiyalarining faoliyatini muvofiqlashtirib boradi;\n4) Oʻzbekiston Respublikasi qonunlarining va Senat qarorlarining ijrosi ustidan nazoratni tashkil etadi;\n5) parlamentlararo aloqalarni amalga oshirish ishlariga hamda xalqaro parlament tashkilotlari ishi bilan bogʻliq Senat guruhlarining faoliyatiga rahbarlik qiladi;\n6) Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi, boshqa davlat organlari, chet davlatlar, xalqaro va boshqa tashkilotlar bilan oʻzaro munosabatlarda Senat nomidan ish koʻradi;\n7) Senat qarorlarini imzolaydi;\n8) ushbu Konstitutsiya va qonun hujjatlarida nazarda tutilgan boshqa vakolatlarni amalga oshiradi.\nOʻzbekiston Respublikasi Oliy Majlisining Senati Raisi farmoyishlar chiqaradi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "102",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1640,23 +824,7 @@
     {
       "raqam": "103",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "103",
-      "sarlavha": "",
       "matn": "Mamlakatning xavfsizligi, barqaror rivojlanishi asoslariga salbiy taʼsir koʻrsatishi mumkin boʻlgan, inson huquqlari va erkinliklariga, jamiyat va davlat manfaatlariga tahdid soladigan faktlar va voqealarni oʻrganish maqsadida Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining qoʻshma qarori bilan parlament tekshiruvi oʻtkazilishi mumkin.\nParlament tekshiruvini oʻtkazish uchun Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi deputatlari va Senati aʼzolari orasidan tenglik asosida maxsus komissiya tuzilib, u oʻz faoliyatini qonunga muvofiq amalga oshiradi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "104",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1672,23 +840,7 @@
     {
       "raqam": "105",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "105",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasining Prezidenti davlat boshligʻidir va davlat hokimiyati organlarining kelishilgan holda faoliyat yuritishini hamda hamkorligini taʼminlaydi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "106",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1704,23 +856,7 @@
     {
       "raqam": "107",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "107",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Prezidenti oʻz vazifasini bajarib turgan davrda boshqa haq toʻlanadigan lavozimni egallashi, vakillik organining deputati boʻlishi, tadbirkorlik faoliyati bilan shugʻullanishi mumkin emas.\nOʻzbekiston Respublikasi Prezidentining shaxsi daxlsizdir va qonun bilan muhofaza etiladi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "108",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1736,23 +872,7 @@
     {
       "raqam": "109",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "109",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasining Prezidenti:\n1) fuqarolarning huquqlari va erkinliklariga, Oʻzbekiston Respublikasining Konstitutsiyasi va qonunlariga rioya etilishining, Oʻzbekiston Respublikasi suvereniteti, xavfsizligi va hududiy yaxlitligining kafilidir, milliy-davlat tuzilishi masalalariga doir qarorlarni amalga oshirish yuzasidan zarur chora-tadbirlar koʻradi;\n2) mamlakat ichkarisida va xalqaro munosabatlarda Oʻzbekiston Respublikasi nomidan ish koʻradi;\n3) muzokaralar olib boradi hamda Oʻzbekiston Respublikasining shartnoma va bitimlarini imzolaydi, respublika tomonidan tuzilgan shartnomalarga, bitimlarga va uning qabul qilingan majburiyatlariga rioya etilishini taʼminlaydi;\n4) oʻz huzurida akkreditatsiyadan oʻtgan diplomatik hamda boshqa vakillarning ishonch va chaqiruv yorliqlarini qabul qiladi;\n5) Oʻzbekiston Respublikasining chet davlatlardagi va xalqaro tashkilotlar huzuridagi diplomatik hamda boshqa vakolatxonalarining rahbarlarini tayinlash uchun nomzodlarni Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdim etadi;\n6) Oʻzbekiston Respublikasi xalqiga hamda Oliy Majlisiga mamlakat ichki va tashqi siyosatini amalga oshirishning eng muhim masalalari yuzasidan murojaat qilish huquqiga ega;\n7) vazirliklarni va boshqa respublika ijro etuvchi hokimiyat organlarini tuzadi hamda tugatadi, shu masalalarga doir farmonlarni keyinchalik Oʻzbekiston Respublikasi Oliy Majlisining Senati tasdigʻiga kiritadi;\n8) Senat Raisi lavozimiga saylash uchun nomzodni Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdim etadi;\n9) Oʻzbekiston Respublikasi Bosh vazirini, Oʻzbekiston Respublikasi Vazirlar Mahkamasi aʼzolarini Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi maʼqullaganidan keyin lavozimga tayinlaydi va ularni lavozimidan ozod etadi;\n10) qoʻmitalar, agentliklar va boshqa respublika davlat organlari rahbarlarini qonunchilikka muvofiq lavozimga tayinlaydi va lavozimidan ozod etadi;\n11) Oʻzbekiston Respublikasi Bosh prokurorini, Oʻzbekiston Respublikasi Hisob palatasi raisini Oʻzbekiston Respublikasi Oliy Majlisining Senati maʼqullaganidan keyin lavozimga tayinlaydi va ularni lavozimidan ozod etadi;\n12) Oʻzbekiston Respublikasi Oliy Majlisining Senati bilan maslahatlashuvlardan keyin Oʻzbekiston Respublikasi Davlat xavfsizlik xizmati raisini lavozimga tayinlaydi va uni lavozimidan ozod etadi;\n13) Oʻzbekiston Respublikasi Oliy Majlisining Senatiga Oʻzbekiston Respublikasi Konstitutsiyaviy sudi, Oʻzbekiston Respublikasi Oliy sudi, Oʻzbekiston Respublikasi Sudyalar oliy kengashi tarkiblariga nomzodlarni, shuningdek Oʻzbekiston Respublikasi Markaziy banki boshqaruvining raisi, respublika korrupsiyaga qarshi kurashish organining rahbari va respublika monopoliyaga qarshi organining rahbari lavozimlariga nomzodlarni taqdim etadi;\n14) Oʻzbekiston Respublikasi Sudyalar oliy kengashining taqdimiga binoan viloyatlar va Toshkent shahar sudlari raislarini va rais oʻrinbosarlarini, Oʻzbekiston Respublikasi Harbiy sudi raisini tayinlaydi va lavozimidan ozod etadi;\n15) viloyatlar hokimlarini va Toshkent shahar hokimini tayinlaydi hamda lavozimidan ozod etadi. Konstitutsiyani, qonunlarni buzgan yoki hokim shaʼni va qadr-qimmatiga dogʻ tushiradigan xatti-harakat sodir etgan tuman va shahar hokimlarini Oʻzbekiston Respublikasi Prezidenti oʻz qarori bilan lavozimidan ozod etishga haqli;\n16) respublika ijro etuvchi hokimiyat organlarining va hokimlarning hujjatlarini toʻxtatadi, bekor qiladi; Oʻzbekiston Respublikasi Vazirlar Mahkamasi majlislarida raislik qilishga haqli;\n17) Oʻzbekiston Respublikasining qonunlarini imzolaydi va eʼlon qiladi; qonunni oʻz eʼtirozlari bilan takroran muhokama qilish va ovozga qoʻyish uchun Oʻzbekiston Respublikasi Oliy Majlisiga qaytarishga haqli;\n18) Oʻzbekiston Respublikasiga hujum qilinganda yoki tajovuzdan bir-birini mudofaa qilish yuzasidan tuzilgan shartnoma majburiyatlarini bajarish zaruriyati tugʻilganda urush holati, umumiy yoki qisman safarbarlik eʼlon qiladi va qabul qilgan qarorini uch kun ichida Oʻzbekiston Respublikasi Oliy Majlisi palatalarining tasdigʻiga kiritadi;\n19) alohida hollarda (real tashqi xavf, ommaviy tartibsizliklar, yirik halokat, tabiiy ofat, epidemiyalar) fuqarolarning xavfsizligini taʼminlashni koʻzlab, Oʻzbekiston Respublikasining butun hududida yoki uning ayrim joylarida favqulodda holat joriy etadi va qabul qilgan qarorini uch kun ichida Oʻzbekiston Respublikasi Oliy Majlisining palatalari tasdigʻiga kiritadi. Favqulodda holat joriy etish shartlari va tartibi qonun bilan belgilanadi;\n20) Oʻzbekiston Respublikasi Qurolli Kuchlarining Oliy Bosh qoʻmondoni hisoblanadi, Qurolli Kuchlarning oliy qoʻmondonlarini tayinlaydi va lavozimidan ozod etadi, oliy harbiy unvonlar beradi;\n21) Oʻzbekiston Respublikasining ordenlari, medallari va yorligʻi bilan mukofotlaydi, Oʻzbekiston Respublikasining malakaviy va faxriy unvonlarini beradi;\n22) Oʻzbekiston Respublikasining fuqaroligiga va siyosiy boshpana berishga oid masalalarni hal etadi;\n23) amnistiya toʻgʻrisidagi hujjatlarni qabul qilish haqida Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdimnomalar kiritadi va Oʻzbekiston Respublikasining sudlari tomonidan hukm qilingan shaxslarni afv etadi;\n24) Oʻzbekiston Respublikasi Prezidenti huzuridagi Xavfsizlik kengashini tuzadi va unga boshchilik qiladi, shuningdek Oʻzbekiston Respublikasi Prezidenti huzuridagi maslahat-kengash organlarini hamda boshqa organlarni shakllantiradi;\n(109-modda birinchi qismining 24-bandi Oʻzbekiston Respublikasining 2026-yil 13-iyuldagi OʻRQ-1158-sonli Konstitutsiyaviy Qonuni tahririda — Qonunchilik maʼlumotlari milliy bazasi, 14.07.2026-y., 03/26/1158/0727-son. Kuchga kirish sanasi — 2026-yil 25-iyul)\n24 1 ) Oʻzbekiston Respublikasi Prezidenti oʻz vakolatlarini amalga oshirishni tashkiliy, huquqiy, tahliliy jihatdan taʼminlash maqsadida Oʻzbekiston Respublikasi Prezidenti Administratsiyasini shakllantiradi hamda uning Rahbarini tayinlaydi.\nOʻzbekiston Respublikasi Prezidenti Administratsiyasining huquqiy maqomi, asosiy vazifalari, faoliyatini tashkil etish tartibi va vakolatlari qonun bilan belgilanadi;\n(109-moddaning birinchi qismi Oʻzbekiston Respublikasining 2026-yil 13-iyuldagi OʻRQ-1158-sonli Konstitutsiyaviy Qonuniga asosan 24 1 -band bilan toʻldirilgan — Qonunchilik maʼlumotlari milliy bazasi, 14.07.2026-y., 03/26/1158/0727-son. Kuchga kirish sanasi — 2026-yil 25-iyul)\n25) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshiradi.\nOʻzbekiston Respublikasi Prezidenti oʻz vakolatlarini bajarishni davlat organlariga yoki mansabdor shaxslarga topshirishga haqli emas.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "110",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1768,23 +888,7 @@
     {
       "raqam": "111",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "111",
-      "sarlavha": "",
       "matn": "Qonunchilik palatasi yoki Senat tarkibida ularning normal faoliyatiga tahdid soluvchi hal qilib boʻlmaydigan ixtiloflar yuz berganda yoxud ular bir necha marta Oʻzbekiston Respublikasining Konstitutsiyasiga zid qarorlar qabul qilgan taqdirda, shuningdek Qonunchilik palatasi bilan Senat oʻrtasida Oʻzbekiston Respublikasi Oliy Majlisining normal faoliyatiga tahdid soluvchi hal qilib boʻlmaydigan ixtiloflar yuz berganda Oʻzbekiston Respublikasi Prezidentining Oʻzbekiston Respublikasi Konstitutsiyaviy sudi bilan bamaslahat qabul qilgan qarori asosida Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi, Senati tarqatib yuborilishi mumkin.\nOʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi, Senati tarqatib yuborilgan taqdirda yangi saylov uch oy mobaynida oʻtkaziladi.\nOʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati favqulodda holat amal qilishi davrida tarqatib yuborilishi mumkin emas.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "112",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1800,23 +904,7 @@
     {
       "raqam": "113",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "113",
-      "sarlavha": "",
       "matn": "Vakolati tugashi munosabati bilan isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidenti umrbod Oʻzbekiston Respublikasi Oliy Majlisi Senati aʼzosi lavozimini egallaydi.\nXX bob. Oʻzbekiston Respublikasi Vazirlar Mahkamasi",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "114",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1832,23 +920,7 @@
     {
       "raqam": "115",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "115",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Vazirlar Mahkamasi:\n1) samarali iqtisodiy, ijtimoiy, soliq va budjet siyosati amalga oshirilishi, ilm-fan, madaniyat, taʼlim, sogʻliqni saqlashni hamda iqtisodiyotning va ijtimoiy sohaning boshqa tarmoqlarini rivojlantirishga doir dasturlarning ishlab chiqilishi hamda bajarilishi uchun javobgar boʻladi;\n2) barqaror iqtisodiy oʻsishni, makroiqtisodiy barqarorlikni taʼminlash, kambagʻallikni qisqartirish, aholi uchun munosib turmush sharoitlarini yaratish, oziq-ovqat xavfsizligini taʼminlash, qulay investitsiyaviy muhitni yaratish, hududlarni kompleks va barqaror rivojlantirish boʻyicha choralar koʻradi;\n3) aholini, shu jumladan nogironligi boʻlgan shaxslarni ijtimoiy himoya qilish tizimining samarali faoliyat koʻrsatishini taʼminlaydi;\n4) atrof-muhitni muhofaza qilish, tabiiy boyliklarni va biologik xilma-xillikni saqlash, iqlim oʻzgarishiga, epidemiyalarga, pandemiyalarga qarshi kurashish hamda ularning oqibatlarini yumshatish sohalarida yagona davlat siyosati amalga oshirilishini taʼminlaydi;\n5) yoshlarga oid davlat siyosatining amalga oshirilishini taʼminlaydi, oilani qoʻllab-quvvatlash, mustahkamlash va himoya qilish, anʼanaviy oilaviy qadriyatlarni saqlash boʻyicha choralar koʻradi;\n6) fuqarolik jamiyati institutlarini qoʻllab-quvvatlash chora-tadbirlarini amalga oshiradi, ijtimoiy-iqtisodiy rivojlantirish hamda ijtimoiy sheriklik dasturlarini ishlab chiqish va amalga oshirishda ularning ishtirok etishini taʼminlaydi;\n7) fuqarolarning iqtisodiy, ijtimoiy hamda boshqa huquqlari va qonuniy manfaatlarini himoya qilish boʻyicha chora-tadbirlarni amalga oshiradi;\n8) Oʻzbekiston Respublikasi Konstitutsiyasi va qonunlari, Oliy Majlis palatalari qarorlari, Oʻzbekiston Respublikasi Prezidenti farmonlari, qarorlari va farmoyishlari ijrosini taʼminlaydi;\n9) ijro etuvchi hokimiyat organlari ishini muvofiqlashtiradi va yoʻnaltiradi, ularning faoliyati ustidan qonunda belgilangan tartibda nazoratni amalga oshiradi;\n10) ijro etuvchi hokimiyat organlarining ishida ochiqlik va shaffoflikni, qonuniylik va samaradorlikni taʼminlash, ularning faoliyatida korrupsiya holatlariga qarshi kurashish, davlat xizmatlarining sifatini oshirish va ulardan foydalanish imkoniyatini kengaytirish boʻyicha choralar koʻradi;\n11) Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasiga mamlakat ijtimoiy-iqtisodiy hayotining eng muhim masalalari yuzasidan har yilgi maʼruzalarni taqdim etadi;\n12) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshiradi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "116",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1864,23 +936,7 @@
     {
       "raqam": "117",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "117",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Bosh vaziri:\n1) Vazirlar Mahkamasi faoliyatini tashkil etadi va unga rahbarlik qiladi, uning samarali ishlashi uchun shaxsan javobgar boʻladi;\n2) Vazirlar Mahkamasining majlislarida raislik qiladi, uning qarorlarini imzolaydi;\n3) xalqaro munosabatlarda Oʻzbekiston Respublikasi Vazirlar Mahkamasi nomidan ish koʻradi;\n4) Oʻzbekiston Respublikasi qonunlarida nazarda tutilgan boshqa vazifalarni bajaradi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "118",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1896,23 +952,7 @@
     {
       "raqam": "119",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "119",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Bosh vaziri va Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi oʻrtasida ziddiyatlar doimiy tus olgan holda Qonunchilik palatasi deputatlari umumiy sonining kamida uchdan bir qismi tomonidan Oʻzbekiston Respublikasi Prezidenti nomiga rasman kiritilgan taklif boʻyicha Oʻzbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining muhokamasiga Bosh vazirga nisbatan ishonchsizlik votumi bildirish haqidagi masala kiritiladi.\nBosh vazirga nisbatan ishonchsizlik votumi, agar Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputatlari umumiy sonining kamida uchdan ikki qismi ovoz bersa, qabul qilingan hisoblanadi. Bunday holatda Oʻzbekiston Respublikasi Prezidenti Bosh vazirni lavozimidan ozod etish toʻgʻrisida qaror qabul qiladi. Bunda Oʻzbekiston Respublikasi Vazirlar Mahkamasining butun tarkibi Bosh vazir bilan birga isteʼfoga chiqadi.\nXXI bob. Mahalliy davlat hokimiyati asoslari. Fuqarolarning oʻzini oʻzi boshqarish organlari",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "120",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1928,23 +968,7 @@
     {
       "raqam": "121",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "121",
-      "sarlavha": "",
       "matn": "Tegishli hududdagi ijro etuvchi hokimiyatga viloyat, tuman va shahar hokimi boshchilik qiladi.\nHokimlarning vakolatlari muddati — besh yil. Ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir viloyat, tuman, shaharning hokimi etib tayinlanishi mumkin emas.\nHokimlarning faoliyatini tashkil etish tartibi qonun bilan belgilanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "122",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1960,23 +984,7 @@
     {
       "raqam": "123",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "123",
-      "sarlavha": "",
       "matn": "Viloyatlar, tumanlar, shaharlar hokimlarining vakolatlari quyidagilardan iborat:\n1) Oʻzbekiston Respublikasining Konstitutsiyasi va qonunlarini, Oliy Majlis palatalarining qarorlarini, Oʻzbekiston Respublikasi Prezidentining farmonlari, qarorlari hamda farmoyishlarini, Vazirlar Mahkamasining, yuqori turuvchi hokimlarning va tegishli xalq deputatlari Kengashlarining qarorlarini bajarish;\n2) hududlarni iqtisodiy, ijtimoiy, madaniy va ekologik jihatdan rivojlantirishni taʼminlashga qaratilgan chora-tadbirlarni amalga oshirish;\n3) mahalliy budjetni shakllantirish va ijro etish;\n4) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshirish.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "124",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -1992,23 +1000,7 @@
     {
       "raqam": "125",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "125",
-      "sarlavha": "",
       "matn": "Viloyat, tuman va shahar hokimi oʻz vakolatlarini yakkaboshchilik asosida amalga oshiradi hamda oʻzi rahbarlik qilayotgan organlarning qarorlari va harakatlari uchun shaxsan javobgar boʻladi.\nViloyat, tuman va shahar hokimi tegishli xalq deputatlari Kengashiga viloyatni, tumanni, shaharni ijtimoiy-iqtisodiy rivojlantirishning eng muhim va dolzarb masalalari yuzasidan hisobotlar taqdim etadi, ushbu hisobotlar boʻyicha xalq deputatlari Kengashi tomonidan tegishli qarorlar qabul qilinadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "126",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2024,23 +1016,7 @@
     {
       "raqam": "127",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "127",
-      "sarlavha": "",
       "matn": "Shaharchalar, qishloqlar va ovullarda, shuningdek shaharlar, shaharchalar, qishloqlar va ovullardagi mahallalarda fuqarolarning yigʻinlari oʻzini oʻzi boshqarish organlari boʻlib, ular raisni saylaydi.\nFuqarolarning oʻzini oʻzi boshqarish organlari davlat hokimiyati organlari tizimiga kirmaydi hamda mahalliy ahamiyatga molik masalalarni fuqarolarning manfaatlaridan, rivojlanishning tarixiy oʻziga xos xususiyatlaridan, shuningdek milliy qadriyatlardan, mahalliy urf-odatlar va anʼanalardan kelib chiqqan holda, qonunga muvofiq mustaqil ravishda hal etishga haqli.\nDavlat fuqarolarning oʻzini oʻzi boshqarish organlari faoliyatini amalga oshirishi uchun zarur shart-sharoitlar yaratadi, ularga qonunda belgilangan vakolatlarini amalga oshirishida koʻmaklashadi.\nFuqarolarning oʻzini oʻzi boshqarish organlari saylovi tartibi, ularning faoliyatini tashkil etish va vakolatlari qonun bilan belgilanadi.\nXXII bob. Saylov tizimi",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "128",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2056,23 +1032,7 @@
     {
       "raqam": "129",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "129",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Prezidenti saylovini, Oʻzbekiston Respublikasi Oliy Majlisiga, viloyatlar, tumanlar, shaharlar davlat hokimiyati vakillik organlariga saylovlarni, shuningdek Oʻzbekiston Respublikasining referendumini tashkil etish va oʻtkazish uchun Oʻzbekiston Respublikasi Oliy Majlisi tomonidan faoliyatining asosiy prinsiplari mustaqillik, qonuniylik, kollegiallik, oshkoralik va adolatlilikdan iborat boʻlgan Oʻzbekiston Respublikasi Markaziy saylov komissiyasi tuziladi.\nOʻzbekiston Respublikasi Markaziy saylov komissiyasi saylov komissiyalari tizimiga boshchilik qiladi, oʻz faoliyatini doimiy asosda amalga oshiradi hamda oʻz faoliyatida Oʻzbekiston Respublikasining Konstitutsiyasiga va qonunlariga amal qiladi.\nOʻzbekiston Respublikasi Markaziy saylov komissiyasining aʼzolari Qoraqalpogʻiston Respublikasi Joʻqorgʻi Kengesining, xalq deputatlari viloyatlar va Toshkent shahar Kengashlarining tavsiyasi boʻyicha Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati tomonidan saylanadi.\nOʻzbekiston Respublikasi Markaziy saylov komissiyasining raisi Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan komissiya aʼzolari orasidan besh yillik muddatga komissiya majlisida saylanadi. Ayni bir shaxs surunkasiga ikki muddatdan ortiq Oʻzbekiston Respublikasi Markaziy saylov komissiyasining raisi etib saylanishi mumkin emas.\nXXIII bob. Sud hokimiyati",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "130",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2088,23 +1048,7 @@
     {
       "raqam": "131",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "131",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasida sud tizimi va sudlar faoliyatining tartibi qonun bilan belgilanadi.\nMaxsus huquqiy rejim oʻrnatilgan hududda faoliyati Oʻzbekiston Respublikasining Konstitutsiyaviy Qonuni bilan belgilanadigan ixtisoslashgan sudlar tuzilishi mumkin.\n(131-modda Oʻzbekiston Respublikasining 2026-yil 13-iyuldagi OʻRQ-1158-sonli Konstitutsiyaviy Qonuniga asosan ikkinchi qism bilan toʻldirilgan — Qonunchilik maʼlumotlari milliy bazasi, 14.07.2026-y., 03/26/1158/0727-son. Kuchga kirish sanasi — 2026-yil 25-iyul)\nFavqulodda sudlar tuzishga yoʻl qoʻyilmaydi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "132",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2120,23 +1064,7 @@
     {
       "raqam": "133",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "133",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Konstitutsiyaviy sudi:\n1) Oʻzbekiston Respublikasi qonunlarining va Oʻzbekiston Respublikasi Oliy Majlisi palatalari qarorlarining, Oʻzbekiston Respublikasi Prezidenti farmonlari, qarorlari va farmoyishlarining, hukumat, mahalliy davlat hokimiyati organlari qarorlarining, Oʻzbekiston Respublikasi davlatlararo shartnomaviy va boshqa majburiyatlarining Oʻzbekiston Respublikasining Konstitutsiyasiga muvofiqligini aniqlaydi;\n2) Oʻzbekiston Respublikasining Prezidenti tomonidan imzolanguniga qadar — Oʻzbekiston Respublikasi konstitutsiyaviy qonunlarining, ratifikatsiya qilish toʻgʻrisidagi Oʻzbekiston Respublikasi qonunlari Oʻzbekiston Respublikasining Prezidenti tomonidan imzolanguniga qadar — Oʻzbekiston Respublikasi xalqaro shartnomalarining Oʻzbekiston Respublikasi Konstitutsiyasiga muvofiqligini aniqlaydi;\n3) referendumga chiqarilayotgan masalalarning Oʻzbekiston Respublikasi Konstitutsiyasiga muvofiqligi toʻgʻrisida xulosa beradi;\n4) Qoraqalpogʻiston Respublikasi Konstitutsiyasining Oʻzbekiston Respublikasining Konstitutsiyasiga, Qoraqalpogʻiston Respublikasi qonunlarining Oʻzbekiston Respublikasining qonunlariga muvofiqligi toʻgʻrisida xulosa beradi;\n5) Oʻzbekiston Respublikasining Konstitutsiyasi va qonunlari normalariga sharh beradi;\n6) Oʻzbekiston Respublikasi Oliy sudining muayyan ishda qoʻllanilishi lozim boʻlgan normativ-huquqiy hujjatlarning Oʻzbekiston Respublikasining Konstitutsiyasiga muvofiqligi toʻgʻrisida sudlar tashabbusi bilan kiritilgan murojaatini koʻrib chiqadi;\n7) konstitutsiyaviy sudlov ishlarini yuritish amaliyotini umumlashtirish natijalari yuzasidan har yili Oʻzbekiston Respublikasi Oliy Majlisi palatalariga va Oʻzbekiston Respublikasi Prezidentiga mamlakatdagi konstitutsiyaviy qonuniylikning holati toʻgʻrisida axborot taqdim etadi;\n8) Oʻzbekiston Respublikasining Konstitutsiyasi va qonunlari bilan berilgan vakolati doirasida boshqa ishlarni koʻrib chiqadi.\nFuqarolar va yuridik shaxslar, agar sud orqali himoya qilishning boshqa barcha vositalaridan foydalanib boʻlingan boʻlsa, sudda koʻrib chiqilishi tugallangan muayyan ishda sud tomonidan oʻziga nisbatan qoʻllanilgan qonunning Konstitutsiyaga muvofiqligi toʻgʻrisidagi shikoyat bilan Oʻzbekiston Respublikasi Konstitutsiyaviy sudiga murojaat qilishga haqli.\nKonstitutsiyaviy sudning qarori rasmiy eʼlon qilingan kundan eʼtiboran kuchga kiradi.\nKonstitutsiyaviy sudning qarori qatʼiy va uning ustidan shikoyat qilinishi mumkin emas.\nKonstitutsiyaviy sudni tashkil etish va uning faoliyati tartibi qonun bilan belgilanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "134",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2152,23 +1080,7 @@
     {
       "raqam": "135",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "135",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi Sudyalar oliy kengashi sudyalar hamjamiyatining mustaqil organi boʻlib, u sudyalar korpusining shakllantirilishini, sud hokimiyati mustaqilligining konstitutsiyaviy prinsipiga rioya etilishini taʼminlaydi.\nOʻzbekiston Respublikasi Sudyalar oliy kengashi raisi va uning oʻrinbosari Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Oliy Majlisining Senati tomonidan besh yillik muddatga saylanadi. Ayni bir shaxs surunkasiga ikki muddatdan ortiq Oʻzbekiston Respublikasi Sudyalar oliy kengashining raisi, rais oʻrinbosari etib saylanishi mumkin emas.\nOʻzbekiston Respublikasi Sudyalar oliy kengashini tashkil etish va uning faoliyati tartibi qonun bilan belgilanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "136",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2184,23 +1096,7 @@
     {
       "raqam": "137",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "137",
-      "sarlavha": "",
       "matn": "Hamma sudlarda ishlar ochiq koʻriladi. Ishlarni yopiq majlisda tinglashga qonunda belgilangan hollardagina yoʻl qoʻyiladi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "138",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2216,23 +1112,7 @@
     {
       "raqam": "139",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "139",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasida sud ishlarini yuritish oʻzbek tilida, qoraqalpoq tilida yoki muayyan joydagi koʻpchilik aholi soʻzlashadigan tilda yoxud qonunga muvofiq boshqa tilda olib boriladi. Sud ishlari olib borilayotgan tilni bilmaydigan sudda qatnashuvchi shaxslarning tarjimon orqali ish materiallari bilan toʻla tanishish va sud ishlarida ishtirok etish huquqi hamda sudda ona tilida soʻzlash huquqi taʼminlanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "140",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2248,23 +1128,7 @@
     {
       "raqam": "141",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "141",
-      "sarlavha": "",
       "matn": "Jismoniy va yuridik shaxslarga malakali yuridik yordam koʻrsatish uchun advokatura faoliyat koʻrsatadi.\nAdvokatura faoliyati qonuniylik, mustaqillik va oʻzini oʻzi boshqarish prinsiplariga asoslanadi.\nAdvokaturani tashkil etish va uning faoliyati tartibi qonun bilan belgilanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "142",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2280,23 +1144,7 @@
     {
       "raqam": "143",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "143",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi hududida qonunlarning aniq va bir xilda bajarilishi ustidan nazoratni Oʻzbekiston Respublikasining Bosh prokurori va unga boʻysunuvchi prokurorlar amalga oshiradi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "144",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2312,23 +1160,7 @@
     {
       "raqam": "145",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "145",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasining prokuratura organlari oʻz vakolatlarini boshqa davlat organlaridan, oʻzga tashkilotlardan, mansabdor shaxslardan mustaqil ravishda, faqat Oʻzbekiston Respublikasining Konstitutsiyasiga va qonunlariga boʻysungan holda amalga oshiradi.\nProkurorlar oʻz vakolatlari davrida siyosiy partiyalarga va siyosiy maqsadlarni koʻzlovchi boshqa jamoat birlashmalariga aʼzolikni toʻxtatib turadilar.\nProkuratura organlarini tashkil etish, ularning vakolatlari va faoliyat koʻrsatish tartibi qonun bilan belgilanadi.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "146",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2344,23 +1176,7 @@
     {
       "raqam": "147",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "147",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi oʻzining yagona moliya, pul va bank tizimiga ega.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "148",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2376,23 +1192,7 @@
     {
       "raqam": "149",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "149",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi hududida yagona soliq tizimi amal qiladi. Soliqlarni joriy qilish huquqi Oʻzbekiston Respublikasining Oliy Majlisiga tegishlidir.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "150",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2408,23 +1208,7 @@
     {
       "raqam": "151",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "151",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasining bank tizimi Oʻzbekiston Respublikasi Markaziy bankidan va banklardan iboratdir.\nOʻzbekiston Respublikasi Markaziy banki pul-kredit va valyuta siyosatini ishlab chiqadi hamda amalga oshiradi.\nOʻzbekiston Respublikasi Markaziy banki mamlakatda banklar faoliyatini tartibga solishni amalga oshiradi, bank va toʻlov tizimlarining barqaror faoliyat koʻrsatishini taʼminlaydi, bundan Oʻzbekiston Respublikasining Konstitutsiyaviy Qonuni bilan maxsus huquqiy rejim oʻrnatilgan hudud mustasno.\n(151-moddaning uchinchi qismi Oʻzbekiston Respublikasining 2026-yil 13-iyuldagi OʻRQ-1158-sonli Konstitutsiyaviy Qonuni tahririda — Qonunchilik maʼlumotlari milliy bazasi, 14.07.2026-y., 03/26/1158/0727-son. Kuchga kirish sanasi — 2026-yil 25-iyul)\nOʻzbekiston Respublikasi Markaziy banki oʻz vazifalarini bajarishda mustaqildir.\nOʻzbekiston Respublikasi Markaziy bankining faoliyatini tashkil etish tartibi qonun bilan belgilanadi.\nXXVII bob. Mudofaa va xavfsizlik",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "152",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
@@ -2440,14 +1224,6 @@
     {
       "raqam": "153",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "153",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasi oʻz xavfsizligini taʼminlash uchun yetarli darajada Qurolli Kuchlariga ega.\nOLTINCHI BOʻLIM. KONSTITUTSIYANI OʻZGARTIRISH TARTIBI",
       "bolim": "",
       "bob": "",
@@ -2456,23 +1232,7 @@
     {
       "raqam": "154",
       "sarlavha": "",
-      "matn": "",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "154",
-      "sarlavha": "",
       "matn": "Oʻzbekiston Respublikasining Konstitutsiyasiga oʻzgartirish va qoʻshimchalar tegishincha Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputatlari va Senati aʼzolari umumiy sonining kamida uchdan ikki qismidan iborat koʻpchiligi tomonidan qabul qilingan konstitutsiyaviy qonun yoki Oʻzbekiston Respublikasining referendumi bilan kiritiladi.\nUshbu Konstitutsiya 1-moddasining va ushbu modda ikkinchi qismining qoidalari qayta koʻrib chiqilishi mumkin emas.\nOʻzbekiston Respublikasining Konstitutsiyasiga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisidagi konstitutsiyaviy qonunda uning normalarini, shuningdek Konstitutsiyaning normalarini qoʻllashning oʻziga xos xususiyatlari nazarda tutilishi mumkin.",
-      "bolim": "",
-      "bob": "",
-      "paragraf": ""
-    },
-    {
-      "raqam": "155",
-      "sarlavha": "",
-      "matn": "",
       "bolim": "",
       "bob": "",
       "paragraf": ""
