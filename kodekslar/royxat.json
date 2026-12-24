@@ -1,26 +1,8 @@
 [
-  {
-    "id": "mk",
-    "nomi": "Mehnat kodeksi",
-    "url": "https://lex.uz/docs/-6257288",
-    "kategoriya": "kodeks"
-  },
-  {
-    "id": "konstitutsiya",
-    "nomi": "Konstitutsiya",
-    "url": "https://lex.uz/docs/-6445145",
-    "kategoriya": "konstitutsiya"
-  },
-  {
-    "id": "lex_4674902",
-    "nomi": "Ҳужжатга таклиф юбориш Аудиони тинглаш Ҳужжат элементидан ҳавола олиш Oʻzbekiston Respublikasining Soliq kodeksi",
-    "url": "https://lex.uz/docs/-4674902",
-    "kategoriya": "qonun"
-  },
-  {
-    "id": "lex_111453",
-    "nomi": "Ҳужжатга таклиф юбориш",
-    "url": "https://lex.uz/docs/-111453",
-    "kategoriya": "qonun"
-  }
+  { "id": "mk", "nomi": "Mehnat kodeksi", "url": "https://lex.uz/docs/-6257288", "kategoriya": "kodeks" },
+  { "id": "konstitutsiya", "nomi": "Konstitutsiya", "url": "https://lex.uz/docs/-6445145", "kategoriya": "konstitutsiya" },
+  { "id": "ok", "nomi": "Oila kodeksi", "url": "https://lex.uz/docs/-104720", "kategoriya": "kodeks" },
+  { "id": "mjtk", "nomi": "MJtK", "url": "https://lex.uz/docs/-97664", "kategoriya": "kodeks" },
+  { "id": "ipk", "nomi": "IPK", "url": "https://lex.uz/docs/-3523891", "kategoriya": "kodeks" },
+  { "id": "ijro", "nomi": "Ijro qonuni", "url": "https://lex.uz/docs/-26477", "kategoriya": "qonun" }
 ]
