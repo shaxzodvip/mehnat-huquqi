@@ -1,10 +1,8 @@
 import html
 import json
-import os
 import re
 from pathlib import Path
 from typing import Dict, List, Optional
-from urllib.parse import urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -16,11 +14,36 @@ INDEKS_PATH = KODEKSLAR_DIR / "indeks.json"
 
 HEADERS = {
     "User-Agent": (
-        "Mozilla/5.0 (compatible; HuquqProParser/2.0; +https://www.huquq-pro.uz)"
+        "Mozilla/5.0 (compatible; HuquqProParser/2.1; +https://www.huquq-pro.uz)"
     ),
     "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "uz-UZ,uz;q=0.9,ru;q=0.7,en;q=0.5",
 }
+
+# Qat'iy tozalash filtrlari
+OKOZ_REGEX = re.compile(r"\b\d{2}\.\d{2}\.\d{2}\.\d{2}\b")
+CHIQINDI_REGEX = re.compile(
+    r"(?:"
+    r"Ҳужжатга\s+таклиф\s+юбориш|"
+    r"Аудиони\s+тинглаш|"
+    r"Ҳужжат\s+элементидан\s+ҳавола\s+олиш|"
+    r"Hujjatga\s+taklif\s+yubori[şs]h?|"
+    r"Audioni\s+tingla[şs]h?|"
+    r"Hujjat\s+elementidan\s+havola\s+oli[şs]h?|"
+    r"Қонунчилик\s+маълумотлари\s+миллий\s+базаси|"
+    r"LexUZ\s+sharhi"
+    r")",
+    re.IGNORECASE,
+)
+SHARH_BOSH_REGEX = re.compile(
+    r"^\s*(?:LexUZ\s+sharhi|Қўшимча\s+маълумот|Qo['ʻ‘’`]?shimcha\s+ma['ʻ‘’`]?lumot|Шарҳ)\s*[:\-—]",
+    re.IGNORECASE,
+)
+QARANG_REGEX = re.compile(
+    r"(?:Oldingi|Keyingi)\s+tahrirga\s+qarang\.?|"
+    r"(?:Олдинги|Кейинги)\s+таҳрирга\s+қаранг\.?",
+    re.IGNORECASE,
+)
 
 
 def normalize_lex_url(raw_url: str) -> str:
@@ -30,17 +53,47 @@ def normalize_lex_url(raw_url: str) -> str:
     return f"https://lex.uz/docs/-{m.group(2)}"
 
 
+def remove_noise_tags(soup: BeautifulSoup) -> None:
+    """button, script, style, svg va lex.uz tool/action elementlarini o'chiradi."""
+    for tag in soup.find_all(["button", "script", "style", "svg", "noscript", "nav", "footer"]):
+        tag.decompose()
+    noise_cls = re.compile(
+        r"(?:btn|button|tool|toolbar|action|share|audio|offer|suggest|comment|print|download|link-copy|act-tools|doc-tools)",
+        re.IGNORECASE,
+    )
+    for el in soup.find_all(class_=noise_cls):
+        # Faqat matni qisqa UI tugma/panellarni o'chiramiz (asosiy moddani kesib yubormaslik uchun)
+        if len(el.get_text(" ", strip=True)) < 250 or CHIQINDI_REGEX.search(el.get_text(" ", strip=True)):
+            el.decompose()
+
+
 def clean_text(text: str) -> str:
     s = html.unescape(str(text or ""))
+    s = CHIQINDI_REGEX.sub(" ", s)
+    s = QARANG_REGEX.sub(" ", s)
     s = re.sub(r"\s+", " ", s).strip()
     return s
+
+
+def is_dirty_line(line: str) -> bool:
+    if not line:
+        return True
+    if OKOZ_REGEX.search(line):
+        return True
+    if SHARH_BOSH_REGEX.search(line):
+        return True
+    return False
+
+
+def has_ui_noise(raw: str) -> bool:
+    return bool(CHIQINDI_REGEX.search(html.unescape(str(raw or ""))))
 
 
 def clean_title(raw_title: str) -> str:
     s = clean_text(raw_title)
     s = re.sub(r"\s*[|—–-]\s*lex\.uz\b.*$", "", s, flags=re.I)
     s = re.sub(r"^lex\.uz\s*[|—–:-]\s*", "", s, flags=re.I)
-    s = s.strip()
+    s = re.sub(r"^[\s|—–:,.;-]+|[\s|—–:,;]+$", "", s).strip()
     if s.startswith("«") and s.endswith("»") and len(s) > 2:
         s = s[1:-1].strip()
     return s
@@ -53,6 +106,8 @@ def is_placeholder_title(title: str) -> bool:
     if re.match(r"^lex\.?uz\s+hujjat(?:\s*#?\d+)?$", t, re.I):
         return True
     if re.match(r"^https?://", t, re.I):
+        return True
+    if has_ui_noise(t):
         return True
     return False
 
@@ -83,25 +138,27 @@ def detect_category(title: str, existing_cat: str = "") -> str:
 
 
 def extract_title(soup: BeautifulSoup, fallback: str) -> str:
-    candidates: List[str] = []
+    meta_candidates: List[str] = []
+    heading_candidates: List[str] = []
 
     og = soup.find("meta", property="og:title")
     if og and og.get("content"):
-        candidates.append(str(og["content"]))
+        meta_candidates.append(str(og["content"]))
+
+    if soup.title and soup.title.string:
+        meta_candidates.append(soup.title.string)
 
     for cls in ("ACT_TITLE", "DOC_TITLE"):
         el = soup.find(class_=re.compile(cls, re.I))
         if el:
-            candidates.append(el.get_text(" ", strip=True))
+            heading_candidates.append(el.get_text(" ", strip=True))
 
     h1 = soup.find("h1")
     if h1:
-        candidates.append(h1.get_text(" ", strip=True))
+        heading_candidates.append(h1.get_text(" ", strip=True))
 
-    if soup.title and soup.title.string:
-        candidates.append(soup.title.string)
-
-    for raw in candidates:
+    clean_headings = [r for r in heading_candidates if not has_ui_noise(r)]
+    for raw in meta_candidates + clean_headings + heading_candidates:
         cleaned = clean_title(raw)
         if cleaned and not is_generic_site_title(cleaned):
             return cleaned[:220]
@@ -110,10 +167,6 @@ def extract_title(soup: BeautifulSoup, fallback: str) -> str:
 
 
 def parse_articles(soup: BeautifulSoup) -> List[Dict[str, str]]:
-    """
-    lex.uz HTML ichidagi moddalarni ajratib oladi.
-    Agar tuzilma notipik bo'lsa, matn bloklari bo'yicha xavfsiz fallback qiladi.
-    """
     articles: List[Dict[str, str]] = []
     current_bolim = ""
     current_bob = ""
@@ -123,8 +176,9 @@ def parse_articles(soup: BeautifulSoup) -> List[Dict[str, str]]:
     container = soup.find(id="divCont") or soup.body or soup
     for el in container.find_all(["div", "p", "h2", "h3", "h4"], recursive=True):
         classes = " ".join(el.get("class") or [])
-        txt = clean_text(el.get_text(" ", strip=True))
-        if not txt:
+        raw_txt = el.get_text(" ", strip=True)
+        txt = clean_text(raw_txt)
+        if not txt or is_dirty_line(txt):
             continue
 
         if "ACT_SECTION" in classes or re.match(r"^[IVXLCDM]+\s*BO['‘’`]?LIM\b", txt, re.I):
@@ -143,7 +197,7 @@ def parse_articles(soup: BeautifulSoup) -> List[Dict[str, str]]:
                 articles.append(current_art)
             if modda_m:
                 raqam = modda_m.group(1)
-                sarlavha = modda_m.group(2).strip()
+                sarlavha = clean_text(modda_m.group(2))
             else:
                 raqam = str(len(articles) + 1)
                 sarlavha = txt
@@ -155,7 +209,7 @@ def parse_articles(soup: BeautifulSoup) -> List[Dict[str, str]]:
                 "bob": current_bob,
                 "paragraf": current_paragraf,
             }
-        elif current_art and ("ACT_TEXT" in classes or el.name == "div" or el.name == "p"):
+        elif current_art and ("ACT_TEXT" in classes or el.name in ("div", "p")):
             if len(el.find_all(["div", "p"])) == 0 and txt != current_art["sarlavha"]:
                 if current_art["matn"]:
                     current_art["matn"] += "\n" + txt
@@ -203,16 +257,22 @@ def main() -> None:
 
         print(f"Yuklanmoqda: {doc_id} -> {norm_url}")
         moddalar: List[Dict[str, str]] = []
-        title = existing_title or doc_id.upper()
+        title = clean_title(existing_title) if existing_title else doc_id.upper()
 
         try:
             resp = requests.get(norm_url, headers=HEADERS, timeout=20)
             resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "html.parser")
 
+            # Avval toza sarlavhani meta/head bilan birga ajratib olamiz, so'ng UI tugmalarni o'chiramiz
             fetched_title = extract_title(soup, "")
-            if fetched_title and (is_placeholder_title(existing_title) or not existing_title):
+            remove_noise_tags(soup)
+
+            if fetched_title and is_placeholder_title(existing_title):
                 title = fetched_title
+                item["nomi"] = title
+                royxat_ozgardi = True
+            elif title != existing_title and has_ui_noise(existing_title):
                 item["nomi"] = title
                 royxat_ozgardi = True
 
