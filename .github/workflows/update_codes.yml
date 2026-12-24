@@ -1,34 +1,50 @@
-name: Lex.uz kodekslarini yangilash
+name: Update Lex.uz Codes
 
 on:
-  schedule:
-    - cron: '0 3 * * 0' # Har yakshanba soat 08:00 (Toshkent vaqti) da avtomatik ishlaydi
-  workflow_dispatch:    # Qo'lda istalgan payt "Run workflow" bosib ishlatish uchun
   push:
+    branches: [main]
     paths:
       - "kodekslar/royxat.json"
+      - "scripts/lex_parser.py"
   repository_dispatch:
     types: [parse_lex_document]
+  workflow_dispatch:
+  schedule:
+    - cron: "0 2 * * 0"
+
+concurrency:
+  group: update-lex-codes-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: write
 
 jobs:
-  update:
+  parse:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - name: Kutubxonalarni o'rnatish
+          python-version: "3.11"
+
+      - name: Install dependencies
         run: pip install requests beautifulsoup4
-      - name: Lex.uz dan barcha kodekslarni yuklash
+
+      - name: Run lex_parser.py
         run: python scripts/lex_parser.py
-      - name: GitHub bazasiga saqlash
+
+      - name: Commit updated kodekslar
         run: |
-          git config user.name "HuquqPro Bot"
-          git config user.email "bot@huquqpro.uz"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add kodekslar/
-          git diff --staged --quiet || git commit -m "Lex.uz kodekslari avtomatik yangilandi"
-          git push
+          if git diff --cached --quiet; then
+            echo "O'zgarish yo'q."
+          else
+            git commit -m "chore(kodeks): kodekslar/indeks.json va hujjatlar yangilandi"
+            git push origin main
+          fi
