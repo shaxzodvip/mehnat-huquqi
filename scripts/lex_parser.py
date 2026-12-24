@@ -165,6 +165,27 @@ def extract_title(soup: BeautifulSoup, fallback: str) -> str:
 
     return fallback
 
+def deduplicate_articles(articles: List[Dict[str, str]]) -> List[Dict[str, str]]:
+    """raqam bo'yicha noyoblaydi: matni eng uzun (to'liq) nusxani saqlaydi."""
+    unique: Dict[str, Dict[str, str]] = {}
+    for idx, art in enumerate(articles):
+        key = str(art.get("raqam") or "").strip() or f"__idx_{idx}"
+        new_len = len(str(art.get("matn") or "").strip())
+        if key not in unique:
+            unique[key] = art
+            continue
+        old = unique[key]
+        old_len = len(str(old.get("matn") or "").strip())
+        if new_len > old_len:
+            unique[key] = {
+                **old,
+                **art,
+                "bolim": art.get("bolim") or old.get("bolim") or "",
+                "bob": art.get("bob") or old.get("bob") or "",
+                "paragraf": art.get("paragraf") or old.get("paragraf") or "",
+            }
+    return list(unique.values())
+
 
 def parse_articles(soup: BeautifulSoup) -> List[Dict[str, str]]:
     articles: List[Dict[str, str]] = []
@@ -219,7 +240,7 @@ def parse_articles(soup: BeautifulSoup) -> List[Dict[str, str]]:
     if current_art:
         articles.append(current_art)
 
-    return articles
+    return deduplicate_articles(articles)
 
 
 def load_royxat() -> List[Dict]:
