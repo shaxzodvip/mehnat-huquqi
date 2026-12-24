@@ -36,9 +36,15 @@
     "kategoriya": "qonun"
   },
   {
-    "id": "22091994_ozbekiston_respubli",
-    "nomi": "22.09.1994. Oʻzbekiston Respublikasining Jinoyat kodeksi",
+    "id": "jinoyat_kodeksi",
+    "nomi": "Jinoyat kodeksi",
     "url": "https://lex.uz/docs/-111453",
     "kategoriya": "kodeks"
+  },
+  {
+    "id": "elektron_tijorat",
+    "nomi": "Elektron tijorat",
+    "url": "https://lex.uz/docs/-6213382",
+    "kategoriya": "qonun"
   }
 ]
