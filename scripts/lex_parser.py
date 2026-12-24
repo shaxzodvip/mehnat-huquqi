@@ -285,6 +285,18 @@ def parse_articles(soup: BeautifulSoup) -> List[Dict[str, str]]:
         container = soup.find(id="divCont") or soup.body or soup
         elements = container.find_all(["div", "p", "h2", "h3", "h4"])
 
+    yangi_tahrir_idx = -1
+    for i, el in enumerate(elements):
+        if el.find(class_="lx_elem"):
+            continue
+        t = extract_elem_text(el)
+        if re.search(r"\(\s*(?:yangi\s+tahriri|янги\s+таҳрири)\s*\)", t, re.I):
+            yangi_tahrir_idx = i
+            break
+
+    if yangi_tahrir_idx != -1:
+        elements = elements[yangi_tahrir_idx + 1:]
+
     for el in elements:
         # Ichma-ich `.lx_elem` bo'lsa, tashqi konteynerni o'tkazib yuboramiz
         if el.find(class_="lx_elem"):
