@@ -1,232 +1,279 @@
+import html
 import json
 import os
 import re
+from pathlib import Path
+from typing import Dict, List, Optional
+from urllib.parse import urlparse
+
 import requests
 from bs4 import BeautifulSoup
 
-KODEKSLAR = [
-    {"id": "mk", "nomi": "Mehnat kodeksi", "url": "https://lex.uz/docs/-6257288"},
-    {"id": "konstitutsiya", "nomi": "Konstitutsiya", "url": "https://lex.uz/docs/-6445145"},
-    {"id": "ok", "nomi": "Oila kodeksi", "url": "https://lex.uz/docs/-104720"},
-    {"id": "mjtk", "nomi": "MJtK", "url": "https://lex.uz/docs/-97664"},
-    {"id": "ipk", "nomi": "IPK", "url": "https://lex.uz/docs/-3523891"},
-    {"id": "ijro", "nomi": "Ijro qonuni", "url": "https://lex.uz/docs/-26477"},
-]
+BASE_DIR = Path(__file__).resolve().parent.parent
+KODEKSLAR_DIR = BASE_DIR / "kodekslar"
+ROYXAT_PATH = KODEKSLAR_DIR / "royxat.json"
+INDEKS_PATH = KODEKSLAR_DIR / "indeks.json"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+    "User-Agent": (
+        "Mozilla/5.0 (compatible; HuquqProParser/2.0; +https://www.huquq-pro.uz)"
+    ),
+    "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "uz-UZ,uz;q=0.9,ru;q=0.7,en;q=0.5",
 }
 
-MODDA_REGEX = re.compile(r"^(\d+(?:[-¹²³⁴⁵⁶⁷⁸⁹⁰\d]+)?)-modda\.\s*(.*)$")
 
-BOLIM_REGEX = re.compile(
-    r"^(?:(?:[IVXLC]+|\d+|BIRINCHI|IKKINCHI|UCHINCHI|TO[ʻ'’`]?RTINCHI|BESHINCHI|OLTINCHI|YETTINCHI|SAKKIZINCHI|TO[ʻ'’`]?QQIZINCHI|O[ʻ'’`]?NINCHI)[\.\-\s]+BO[ʻ'’`]?LIM\b.*|(?:UMUMIY|MAXSUS)\s+QISM\b.*)$",
-    re.IGNORECASE,
-)
-BOB_REGEX = re.compile(
-    r"^(?:[IVXLC]+|\d+(?:[-¹²³⁴⁵⁶⁷⁸⁹⁰\d]+)?)[\.\-\s]+BOB\b.*$",
-    re.IGNORECASE,
-)
-PARAGRAF_REGEX = re.compile(
-    r"^(?:§\s*\d+.*|\d+(?:[-¹²³⁴⁵⁶⁷⁸⁹⁰\d]+)?\s*[-–]?\s*(?:§|paragraf)\b.*)$",
-    re.IGNORECASE,
-)
-
-OKOZ_REGEX = re.compile(r"\b\d{2}\.\d{2}\.\d{2}\.\d{2}\b")
-SHARH_BOSH_REGEX = re.compile(r"^(?:lex\.?uz\s+sharhi|lex\.?uz\s+шарҳи|комментарий\s+lex\.?uz)$", re.IGNORECASE)
-QARANG_REGEX = re.compile(r"^(?:qarang:|қаранг:|см\.?:|batafsil:)", re.IGNORECASE)
-
-# Qavs ichidagi barcha tahrir/o'zgartirish/to'ldirish izohlarini olib tashlash
-TAHRIR_IZOH_REGEX = re.compile(
-    r"^\(.*(?:tahririda|to[ʻ'’`]?ldirilgan|chiqarib\s+tashlangan|o[ʻ'’`]?zgartirish|"
-    r"qonunchilik\s+ma[ʻ'’`]?lumotlari\s+milliy\s+bazasi|qonun\s+hujjatlari\s+to[ʻ'’`]?plami|"
-    r"axborotnomasi|o[ʻ'’`]?rq-\d+|kuchga\s+kirish\s+sanasi).*\)\.?$",
-    re.IGNORECASE,
-)
-
-CHIQINDI_IBORALAR = [
-    r"Ҳужжатга таклиф юбориш",
-    r"Аудиони тинглаш",
-    r"Ҳужжат элементидан ҳавола олиш",
-    r"Hujjatga taklif yuborish",
-    r"Audioni tinglash",
-    r"Hujjat elementidan havola olish",
-    r"Отправить предложение к документу",
-    r"Прослушать аудио",
-    r"Получить ссылку на элемент документа",
-    r"Oldingi\s+tahrirga\s+qarang\.?",
-    r"Keyingi\s+tahrirga\s+qarang\.?",
-    r"Олдинги\s+таҳрирга\s+қаранг\.?",
-    r"Кейинги\s+таҳрирга\s+қаранг\.?",
-    r"\[(?:OKOZ|TSZ|ОКОЗ):.*?\]",
-]
-CHIQINDI_REGEX = re.compile("|".join(CHIQINDI_IBORALAR), re.IGNORECASE | re.DOTALL)
+def normalize_lex_url(raw_url: str) -> str:
+    m = re.search(r"lex\.uz/(?:[a-z]{2}/)?docs/(-?)(\d+)", str(raw_url or ""), re.I)
+    if not m:
+        return str(raw_url or "").strip()
+    return f"https://lex.uz/docs/-{m.group(2)}"
 
 
-def tozalash(matn: str) -> str:
-    # Avval barcha bo'sh joy va qator tashlashlarni bitta probelga keltiramiz
-    matn = re.sub(r"\s+", " ", matn).strip()
-    matn = CHIQINDI_REGEX.sub("", matn)
-    matn = re.sub(r"\s+", " ", matn).strip()
-    return matn
+def clean_text(text: str) -> str:
+    s = html.unescape(str(text or ""))
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
 
 
-def kodeksni_olish(kodeks: dict) -> list:
-    print(f"Yuklanmoqda: {kodeks['nomi']} ({kodeks['url']})")
-    resp = requests.get(kodeks["url"], headers=HEADERS, timeout=60)
-    resp.raise_for_status()
-    soup = BeautifulSoup(resp.text, "html.parser")
+def clean_title(raw_title: str) -> str:
+    s = clean_text(raw_title)
+    s = re.sub(r"\s*[|—–-]\s*lex\.uz\b.*$", "", s, flags=re.I)
+    s = re.sub(r"^lex\.uz\s*[|—–:-]\s*", "", s, flags=re.I)
+    s = s.strip()
+    if s.startswith("«") and s.endswith("»") and len(s) > 2:
+        s = s[1:-1].strip()
+    return s
 
-    asosiy = soup.find(id="divCont") or soup
 
-    for tag in asosiy.select(
-        "script, style, button, svg, input, select, "
-        ".lx_link_old, .lx_comment, .lex_comment, .act_tools, .doc_tools, "
-        "[class*='comment'], [class*='tool'], [class*='audio'], [class*='suggest'], [class*='btn'], [class*='menu']"
-    ):
-        tag.decompose()
+def is_placeholder_title(title: str) -> bool:
+    t = str(title or "").strip()
+    if len(t) < 3:
+        return True
+    if re.match(r"^lex\.?uz\s+hujjat(?:\s*#?\d+)?$", t, re.I):
+        return True
+    if re.match(r"^https?://", t, re.I):
+        return True
+    return False
 
-    for el in list(asosiy.find_all(["div", "span", "a", "ul", "li"])):
-        if el.attrs is None:
-            continue
-        t = el.get_text(" ", strip=True)
-        if t and len(t) < 160 and not tozalash(t):
-            el.decompose()
 
-    qatorlar = []
-    sharh_ichida = False
+def is_generic_site_title(title: str) -> bool:
+    low = title.lower().replace("'", "").replace("’", "")
+    return (
+        len(low) < 4
+        or low in {"lex.uz", "lexuz", "lex uz"}
+        or "qonunchilik malumotlari milliy bazasi" in low
+        or "национальная база данных законодательства" in low
+    )
 
-    for el in asosiy.find_all(["div", "p"]):
-        if el.find(["div", "p"]):
-            continue
-        q = tozalash(el.get_text(" ", strip=True))
-        if not q or OKOZ_REGEX.search(q):
-            continue
 
-        # Qavsli tahrir izohlarini tashlab ketish
-        if TAHRIR_IZOH_REGEX.match(q):
-            continue
+def detect_category(title: str, existing_cat: str = "") -> str:
+    valid = {"konstitutsiya", "kodeks", "qonun", "qaror", "boshqa"}
+    c = str(existing_cat or "").strip().lower()
+    if c in valid and not is_placeholder_title(title):
+        return c
+    low = title.lower()
+    if "konstitutsiya" in low:
+        return "konstitutsiya"
+    if "kodeksi" in low or "kodeks" in low:
+        return "kodeks"
+    if "qarori" in low or "farmoni" in low or "qaror" in low or "farmon" in low:
+        return "qaror"
+    return c if c in valid else "qonun"
 
-        if SHARH_BOSH_REGEX.match(q):
-            sharh_ichida = True
-            continue
-        if QARANG_REGEX.match(q):
-            sharh_ichida = False
-            continue
-        if sharh_ichida:
-            sharh_ichida = False
-            if len(q) < 260 and not MODDA_REGEX.match(q):
-                continue
 
-        qatorlar.append(q)
+def extract_title(soup: BeautifulSoup, fallback: str) -> str:
+    candidates: List[str] = []
 
-    moddalar_dict = {}
-    tartib = []
-    joriy = None
+    og = soup.find("meta", property="og:title")
+    if og and og.get("content"):
+        candidates.append(str(og["content"]))
 
-    joriy_bolim = ""
-    joriy_bob = ""
-    joriy_paragraf = ""
-    kutilayotgan_sarlavha = None
+    for cls in ("ACT_TITLE", "DOC_TITLE"):
+        el = soup.find(class_=re.compile(cls, re.I))
+        if el:
+            candidates.append(el.get_text(" ", strip=True))
 
-    def saqlash(m_obj):
-        if not m_obj or not m_obj["matn"].strip():
-            return
-        r = m_obj["raqam"]
-        if r not in moddalar_dict:
-            moddalar_dict[r] = m_obj
-            tartib.append(r)
-        elif len(m_obj["matn"]) > len(moddalar_dict[r]["matn"]):
-            moddalar_dict[r] = m_obj
+    h1 = soup.find("h1")
+    if h1:
+        candidates.append(h1.get_text(" ", strip=True))
 
-    for q in qatorlar:
-        if BOLIM_REGEX.match(q):
-            saqlash(joriy)
-            joriy = None
-            joriy_bolim = q
-            joriy_bob = ""
-            joriy_paragraf = ""
-            kutilayotgan_sarlavha = "bolim"
+    if soup.title and soup.title.string:
+        candidates.append(soup.title.string)
+
+    for raw in candidates:
+        cleaned = clean_title(raw)
+        if cleaned and not is_generic_site_title(cleaned):
+            return cleaned[:220]
+
+    return fallback
+
+
+def parse_articles(soup: BeautifulSoup) -> List[Dict[str, str]]:
+    """
+    lex.uz HTML ichidagi moddalarni ajratib oladi.
+    Agar tuzilma notipik bo'lsa, matn bloklari bo'yicha xavfsiz fallback qiladi.
+    """
+    articles: List[Dict[str, str]] = []
+    current_bolim = ""
+    current_bob = ""
+    current_paragraf = ""
+    current_art: Optional[Dict[str, str]] = None
+
+    container = soup.find(id="divCont") or soup.body or soup
+    for el in container.find_all(["div", "p", "h2", "h3", "h4"], recursive=True):
+        classes = " ".join(el.get("class") or [])
+        txt = clean_text(el.get_text(" ", strip=True))
+        if not txt:
             continue
 
-        if BOB_REGEX.match(q):
-            saqlash(joriy)
-            joriy = None
-            joriy_bob = q
-            joriy_paragraf = ""
-            kutilayotgan_sarlavha = "bob"
+        if "ACT_SECTION" in classes or re.match(r"^[IVXLCDM]+\s*BO['‘’`]?LIM\b", txt, re.I):
+            current_bolim = txt
+            continue
+        if "ACT_CHAPTER" in classes or re.match(r"^\d+\s*-?\s*BOB\b", txt, re.I):
+            current_bob = txt
+            continue
+        if "ACT_PARAGRAPH" in classes or txt.startswith("§"):
+            current_paragraf = txt
             continue
 
-        if PARAGRAF_REGEX.match(q):
-            saqlash(joriy)
-            joriy = None
-            joriy_paragraf = q
-            kutilayotgan_sarlavha = "paragraf"
-            continue
-
-        m = MODDA_REGEX.match(q)
-        if m:
-            saqlash(joriy)
-            kutilayotgan_sarlavha = None
-            raqam = m.group(1)
-            qoldiq = m.group(2).strip()
-            if len(qoldiq) > 150:
-                sarlavha = f"{raqam}-modda"
-                bosh_matn = qoldiq
+        modda_m = re.match(r"^(\d+(?:-\d+)?)\s*-\s*modda\.?\s*(.*)$", txt, re.I)
+        if "ACT_ARTICLE" in classes or modda_m:
+            if current_art:
+                articles.append(current_art)
+            if modda_m:
+                raqam = modda_m.group(1)
+                sarlavha = modda_m.group(2).strip()
             else:
-                sarlavha = qoldiq or f"{raqam}-modda"
-                bosh_matn = ""
-            joriy = {
-                "kodeks": kodeks["nomi"],
+                raqam = str(len(articles) + 1)
+                sarlavha = txt
+            current_art = {
                 "raqam": raqam,
                 "sarlavha": sarlavha,
-                "matn": bosh_matn,
-                "bolim": joriy_bolim,
-                "bob": joriy_bob,
-                "paragraf": joriy_paragraf,
+                "matn": "",
+                "bolim": current_bolim,
+                "bob": current_bob,
+                "paragraf": current_paragraf,
             }
-        elif joriy is not None:
-            joriy["matn"] = (joriy["matn"] + "\n\n" + q).strip() if joriy["matn"] else q
-        elif kutilayotgan_sarlavha and len(q) < 180:
-            if kutilayotgan_sarlavha == "bolim":
-                joriy_bolim = f"{joriy_bolim}. {q}"
-            elif kutilayotgan_sarlavha == "bob":
-                joriy_bob = f"{joriy_bob}. {q}"
-            elif kutilayotgan_sarlavha == "paragraf":
-                joriy_paragraf = f"{joriy_paragraf}. {q}"
-            kutilayotgan_sarlavha = None
+        elif current_art and ("ACT_TEXT" in classes or el.name == "div" or el.name == "p"):
+            if len(el.find_all(["div", "p"])) == 0 and txt != current_art["sarlavha"]:
+                if current_art["matn"]:
+                    current_art["matn"] += "\n" + txt
+                else:
+                    current_art["matn"] = txt
 
-    saqlash(joriy)
-    natija = [moddalar_dict[r] for r in tartib]
-    print(f" -> {len(natija)} ta toza modda ajratib olindi.")
-    return natija
+    if current_art:
+        articles.append(current_art)
+
+    return articles
 
 
-def main():
-    os.makedirs("kodekslar", exist_ok=True)
-    indeks = []
-    for k in KODEKSLAR:
+def load_royxat() -> List[Dict]:
+    if not ROYXAT_PATH.exists():
+        return []
+    raw = json.loads(ROYXAT_PATH.read_text(encoding="utf-8"))
+    if isinstance(raw, list):
+        return raw
+    if isinstance(raw, dict):
+        return raw.get("hujjatlar") or raw.get("kodekslar") or []
+    return []
+
+
+def main() -> None:
+    KODEKSLAR_DIR.mkdir(parents=True, exist_ok=True)
+    royxat = load_royxat()
+    if not royxat:
+        print("kodekslar/royxat.json bo'sh yoki topilmadi.")
+        return
+
+    royxat_ozgardi = False
+    indeks: List[Dict] = []
+
+    for item in royxat:
+        if not isinstance(item, dict):
+            continue
+        doc_id = str(item.get("id") or "").strip().replace(".json", "")
+        raw_url = str(item.get("url") or item.get("lexUrl") or "").strip()
+        if not doc_id or not raw_url:
+            continue
+
+        norm_url = normalize_lex_url(raw_url)
+        existing_title = str(item.get("nomi") or "").strip()
+        existing_cat = str(item.get("kategoriya") or "").strip()
+
+        print(f"Yuklanmoqda: {doc_id} -> {norm_url}")
+        moddalar: List[Dict[str, str]] = []
+        title = existing_title or doc_id.upper()
+
         try:
-            moddalar = kodeksni_olish(k)
-            if moddalar:
-                fayl_yoli = f"kodekslar/{k['id']}.json"
-                with open(fayl_yoli, "w", encoding="utf-8") as f:
-                    json.dump(
-                        {"kodeks": k["nomi"], "url": k["url"], "moddalar": moddalar},
-                        f,
-                        ensure_ascii=False,
-                    )
-                indeks.append({
-                    "id": k["id"],
-                    "nomi": k["nomi"],
-                    "url": k["url"],
-                    "soni": len(moddalar),
-                })
-        except Exception as e:
-            print(f"Xatolik ({k['nomi']}): {e}")
+            resp = requests.get(norm_url, headers=HEADERS, timeout=20)
+            resp.raise_for_status()
+            soup = BeautifulSoup(resp.text, "html.parser")
 
-    with open("kodekslar/indeks.json", "w", encoding="utf-8") as f:
-        json.dump({"kodekslar": indeks}, f, ensure_ascii=False, indent=2)
+            fetched_title = extract_title(soup, "")
+            if fetched_title and (is_placeholder_title(existing_title) or not existing_title):
+                title = fetched_title
+                item["nomi"] = title
+                royxat_ozgardi = True
+
+            moddalar = parse_articles(soup)
+            print(f"  OK: {title} ({len(moddalar)} modda)")
+        except Exception as exc:
+            print(f"  XATO ({doc_id}): {exc}")
+
+        kategoriya = detect_category(title, existing_cat)
+        if item.get("kategoriya") != kategoriya:
+            item["kategoriya"] = kategoriya
+            royxat_ozgardi = True
+        if item.get("url") != norm_url:
+            item["url"] = norm_url
+            royxat_ozgardi = True
+
+        doc_path = KODEKSLAR_DIR / f"{doc_id}.json"
+        if moddalar:
+            doc_payload = {
+                "id": doc_id,
+                "nomi": title,
+                "url": norm_url,
+                "kategoriya": kategoriya,
+                "soni": len(moddalar),
+                "moddalar": moddalar,
+            }
+            doc_path.write_text(
+                json.dumps(doc_payload, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            soni = len(moddalar)
+        elif doc_path.exists():
+            try:
+                old_doc = json.loads(doc_path.read_text(encoding="utf-8"))
+                soni = int(old_doc.get("soni") or len(old_doc.get("moddalar") or []))
+            except Exception:
+                soni = 0
+        else:
+            soni = 0
+
+        indeks.append(
+            {
+                "id": doc_id,
+                "nomi": title,
+                "url": norm_url,
+                "kategoriya": kategoriya,
+                "soni": soni,
+            }
+        )
+
+    if royxat_ozgardi:
+        ROYXAT_PATH.write_text(
+            json.dumps(royxat, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+
+    INDEKS_PATH.write_text(
+        json.dumps(indeks, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Tayyor! {len(indeks)} ta hujjat kodekslar/indeks.json ga yozildi.")
 
 
 if __name__ == "__main__":
